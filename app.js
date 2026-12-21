@@ -37,17 +37,20 @@ function dessin(nom, c){
   return '<svg viewBox="0 0 180 180">'+(d[nom]||'')+'</svg>';
 }
 
+var chap = 0;
+function gras(s){ return esc(s).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>'); }
+function theme(id){ return T.filter(function(x){ return x.id===id; })[0]; }
+etat.page = etat.page || {}; etat.fini = etat.fini || {};
+
 function afficher(){
   document.querySelectorAll('#menu button').forEach(function(b){ b.classList.toggle('actif', b.dataset.onglet===onglet); });
   ecran.scrollTop = 0;
   if (onglet==='decouvrir') decouvrir(); else if (ouvert) cours(ouvert); else mesCours();
 }
 
-function blocsDetail(t, avecEtapes){
+function blocsDetail(t){
   var h = '<div class="bloc"><h3>Ce que font les pros</h3><p>'+esc(t.pros)+'</p></div>';
-  h += '<div class="bloc"><h3>Des exemples</h3>' + t.exemples.map(function(x){ return '<div class="ex" style="border-color:'+t.couleur+'"><b>'+esc(x.titre)+'</b>'+esc(x.texte)+'</div>'; }).join('') + '</div>';
   h += '<div class="pourvous"><div class="surtitre">Une idée pour vous</div><p class="serif">'+esc(t.pourVous)+'</p></div>';
-  if (avecEtapes) h += '<div class="bloc"><h3>Pour commencer</h3><ol class="etapes">' + t.etapes.map(function(s){ return '<li>'+esc(s)+'</li>'; }).join('') + '</ol></div>';
   return h;
 }
 
@@ -58,7 +61,7 @@ function decouvrir(){
   h += '<div class="progres"><i style="width:'+(faits/T.length*100)+'%"></i></div>';
   if (!restants.length){
     var non = T.filter(function(t){ return etat.choix[t.id]==='non'; }).length;
-    h += '<div class="vide"><div class="serif">Vous avez tout vu.</div>Vos thèmes choisis sont dans « Mes cours ».'+(non?'<button class="btn plein" id="revoir">Revoir les '+non+' thèmes écartés</button>':'')+'</div>';
+    h += '<div class="vide"><div class="serif">Vous avez tout vu.</div>Vos cours sont dans « Mes cours ».'+(non?'<button class="btn plein" id="revoir">Revoir les '+non+' thèmes écartés</button>':'')+'</div>';
     ecran.innerHTML = h;
     var r = document.getElementById('revoir');
     if (r) r.onclick = function(){ T.forEach(function(t){ if (etat.choix[t.id]==='non') delete etat.choix[t.id]; }); sauver(); afficher(); };
@@ -67,30 +70,75 @@ function decouvrir(){
   var t = restants[0];
   h += '<div class="carte"><div class="illu" style="background:'+clair(t.couleur)+'">'+dessin(t.illu,t.couleur)+'</div><div class="corps">';
   h += '<h2>'+esc(t.titre)+'</h2><p class="accroche">'+esc(t.accroche)+'</p>';
-  h += detail ? blocsDetail(t,false) : '<button class="lien" id="plus">Raconte-moi →</button>';
+  h += detail ? blocsDetail(t) : '<button class="lien" id="plus">Raconte-moi →</button>';
   h += '<div class="choix"><button class="btn non" id="non">Pas pour moi</button><button class="btn oui" id="oui">Intéressée</button></div></div></div>';
   ecran.innerHTML = h;
   var p = document.getElementById('plus'); if (p) p.onclick = function(){ detail = true; decouvrir(); };
-  document.getElementById('oui').onclick = function(){ etat.choix[t.id]='oui'; detail=false; sauver(); afficher(); };
+  // Interessee : le cours commence tout de suite
+  document.getElementById('oui').onclick = function(){ etat.choix[t.id]='oui'; etat.page[t.id]=0; detail=false; sauver(); onglet='cours'; ouvert=t.id; afficher(); };
   document.getElementById('non').onclick = function(){ etat.choix[t.id]='non'; detail=false; sauver(); afficher(); };
+}
+
+// Chapitres d'un cours : introduction + chapitres ecrits (cours1..4.js), sinon la fiche
+function chapitres(t){
+  var intro = { type:'intro', titre:'Le principe', textes:[t.accroche, t.pros] };
+  var c = (window.COURS && window.COURS[t.id]) || [
+    { type:'reels', titre:'Des exemples', textes:[], exemples:t.exemples.map(function(e){ return { qui:e.titre, quoi:e.texte }; }) },
+    { type:'etapes', titre:'Comment faire', textes:[], etapes:t.etapes.map(function(e,i){ return { titre:'Étape '+(i+1), texte:e }; }) },
+    { type:'exercice', titre:'À vous de jouer', textes:[t.pourVous] }
+  ];
+  return [intro].concat(c);
+}
+
+var ICONE = { conversation:'bulle', etapes:'outils', reels:'etoiles', astuces:'idee', limites:'balance', exercice:'cible' };
+
+function rendreChapitre(t, c){
+  var h = '';
+  var illu = c.type==='intro' || c.type==='marche' ? t.illu : (ICONE[c.type] || t.illu);
+  h += '<div class="illu" style="background:'+clair(t.couleur)+'">'+dessin(illu,t.couleur)+'</div><div class="corps">';
+  h += '<div class="surtitre" style="color:'+t.couleur+'">'+esc(t.titre)+'</div><h2>'+esc(c.titre)+'</h2>';
+  (c.textes||[]).forEach(function(p){ h += '<p class="para">'+gras(p)+'</p>'; });
+  if (c.echanges) h += '<div class="tel"><div class="tel-haut">Claude</div>' + c.echanges.map(function(e){ return '<div class="msg '+(e.qui==='vous'?'vous':'claude')+'">'+gras(e.texte)+'</div>'; }).join('') + '</div>';
+  if (c.etapes) h += '<ol class="frise">' + c.etapes.map(function(e){ return '<li><b>'+esc(e.titre)+'</b><span>'+gras(e.texte)+'</span></li>'; }).join('') + '</ol>';
+  if (c.exemples) h += c.exemples.map(function(e){ return '<div class="reel"><div class="pastille" style="background:'+t.couleur+'">'+esc((e.qui||'?').charAt(0))+'</div><div><b>'+esc(e.qui)+'</b><p>'+gras(e.quoi)+'</p>'+(e.source?'<small>Source : '+esc(e.source)+'</small>':'')+'</div></div>'; }).join('');
+  if (c.astuces) h += '<ul class="astuces">' + c.astuces.map(function(a){ return '<li>'+gras(a)+'</li>'; }).join('') + '</ul>';
+  if (c.phrase) h += '<div class="adire"><div class="surtitre">À dire à Claude</div><p>« '+esc(c.phrase)+' »</p><button class="lien" id="copier">Copier la phrase</button></div>';
+  return h + '</div>';
+}
+
+function cours(id){
+  var t = theme(id), ch = chapitres(t), n = ch.length;
+  var i = Math.min(etat.page[id]||0, n-1);
+  var h = '<button class="retour" id="ret">← Mes cours</button>';
+  h += '<div class="progres"><i style="width:'+((i+1)/n*100)+'%;background:'+t.couleur+'"></i></div><div class="surtitre" style="margin:-12px 0 14px">Chapitre '+(i+1)+' sur '+n+'</div>';
+  h += '<div class="carte">' + rendreChapitre(t, ch[i]) + '</div>';
+  h += '<div class="pied">';
+  if (i>0) h += '<button class="btn non petitbtn" id="prec">← Retour</button>';
+  h += '<button class="btn oui" id="suite">'+(i<n-1?'Suite →':'J’ai terminé ✓')+'</button></div>';
+  h += '<div class="pied2"><button class="lien gris" id="tard">Je continue plus tard</button><button class="lien gris" id="nonfin">Finalement ça ne m’intéresse pas</button></div>';
+  ecran.innerHTML = h;
+  var cp = document.getElementById('copier');
+  if (cp) cp.onclick = function(){ try { navigator.clipboard.writeText(ch[i].phrase); cp.textContent='Copiée ✓'; } catch(e){} };
+  document.getElementById('ret').onclick = function(){ ouvert = null; afficher(); };
+  var pr = document.getElementById('prec'); if (pr) pr.onclick = function(){ etat.page[id]=i-1; sauver(); afficher(); };
+  document.getElementById('suite').onclick = function(){
+    if (i<n-1){ etat.page[id]=i+1; sauver(); afficher(); }
+    else { etat.fini[id]=true; sauver(); ouvert=null; onglet='decouvrir'; afficher(); }
+  };
+  document.getElementById('tard').onclick = function(){ ouvert=null; onglet='decouvrir'; afficher(); };
+  document.getElementById('nonfin').onclick = function(){ etat.choix[id]='non'; delete etat.page[id]; delete etat.fini[id]; sauver(); ouvert=null; onglet='decouvrir'; afficher(); };
 }
 
 function mesCours(){
   var l = T.filter(function(t){ return etat.choix[t.id]==='oui'; });
   var h = '<div class="entete"><div class="surtitre">Vos centres d’intérêt</div><h1>Mes cours</h1></div>';
-  if (!l.length) h += '<div class="vide"><div class="serif">Rien pour l’instant.</div>Dites « Intéressée » sur un thème dans Découvrir, il viendra se ranger ici.</div>';
-  else h += '<div class="liste">' + l.map(function(t){ return '<button class="ligne" data-id="'+t.id+'"><div class="mini" style="background:'+clair(t.couleur)+'">'+dessin(t.illu,t.couleur)+'</div><div><h3 class="serif">'+esc(t.titre)+'</h3><p>'+esc(t.accroche)+'</p></div></button>'; }).join('') + '</div>';
+  if (!l.length) h += '<div class="vide"><div class="serif">Rien pour l’instant.</div>Dites « Intéressée » sur un thème dans Découvrir : le cours commence aussitôt et se range ici.</div>';
+  else h += '<div class="liste">' + l.map(function(t){
+    var n = chapitres(t).length, p = etat.fini[t.id] ? n : (etat.page[t.id]||0);
+    var etatTxt = etat.fini[t.id] ? 'Terminé ✓' : (p ? 'Chapitre '+(p+1)+' sur '+n : 'À commencer');
+    return '<button class="ligne" data-id="'+t.id+'"><div class="mini" style="background:'+clair(t.couleur)+'">'+dessin(t.illu,t.couleur)+'</div><div style="flex:1"><h3 class="serif">'+esc(t.titre)+'</h3><p>'+etatTxt+'</p><div class="mini-prog"><i style="width:'+(p/n*100)+'%;background:'+t.couleur+'"></i></div></div></button>'; }).join('') + '</div>';
   ecran.innerHTML = h;
-  ecran.querySelectorAll('.ligne').forEach(function(b){ b.onclick = function(){ ouvert = b.dataset.id; afficher(); }; });
-}
-
-function cours(id){
-  var t = T.filter(function(x){ return x.id===id; })[0];
-  var h = '<button class="retour" id="ret">← Mes cours</button><div class="carte"><div class="illu" style="background:'+clair(t.couleur)+'">'+dessin(t.illu,t.couleur)+'</div><div class="corps">';
-  h += '<h2>'+esc(t.titre)+'</h2><p class="accroche">'+esc(t.accroche)+'</p>' + blocsDetail(t,true) + '</div></div><button class="retirer" id="retirer">Retirer de mes cours</button>';
-  ecran.innerHTML = h;
-  document.getElementById('ret').onclick = function(){ ouvert = null; afficher(); };
-  document.getElementById('retirer').onclick = function(){ delete etat.choix[id]; ouvert = null; sauver(); afficher(); };
+  ecran.querySelectorAll('.ligne').forEach(function(b){ b.onclick = function(){ var id=b.dataset.id; if (etat.fini[id]) etat.page[id]=0; ouvert = id; afficher(); }; });
 }
 
 document.querySelectorAll('#menu button').forEach(function(b){ b.onclick = function(){ onglet = b.dataset.onglet; ouvert = null; afficher(); }; });

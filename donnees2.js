@@ -1,0 +1,175 @@
+// Themes supplementaires (v1.1)
+(function(){
+function t(id, titre, illu, couleur, accroche, pros, ex, pourVous, etapes){
+  window.THEMES.push({ id:id, titre:titre, illu:illu, couleur:couleur, accroche:accroche, pros:pros,
+    exemples: ex.map(function(e){ return { titre:e[0], texte:e[1] }; }), pourVous:pourVous, etapes:etapes });
+}
+t("critique","Un œil critique sur vos photos","photo","#B5655B",
+ "Montrez une photo : Claude analyse la lumière, le cadrage et l'émotion, comme un jury.",
+ "Des photographes envoient leurs images à Claude avant un concours ou une exposition. Il commente la composition, la lumière, la cohérence d'une série, et aide à choisir les meilleures. Il ne remplace pas votre œil : il donne un deuxième avis, sans fatigue ni complaisance.",
+ [["Avant un concours","Classer 40 photos et garder les 10 les plus fortes, avec la raison de chaque choix."],["Une série","Repérer l'image qui casse l'harmonie d'une série."],["Le texte d'expo","Écrire le texte d'intention d'une série à partir des images."]],
+ "Faire pré-trier vos photos de mariage pour un concours comme le WPJA.",
+ ["Envoyer les photos à Claude.","Dire pour quoi elles sont faites : concours, client, exposition.","Lui demander un classement argumenté."]);
+t("vieilleecriture","Déchiffrer les vieilles écritures","document","#8C7A5B",
+ "Lettres anciennes, registres, archives : Claude lit l'écriture à la main et la retranscrit.",
+ "Des généalogistes et des historiens photographient des actes anciens et des lettres de famille. Claude retranscrit l'écriture, même difficile, traduit le latin ou le vieux français et explique les abréviations.",
+ [["Un acte de baptême","Retranscrire un registre paroissial du XVIIIe siècle."],["Une lettre de famille","Lire une lettre manuscrite et la mettre au propre."],["Une carte postale","Déchiffrer le dos d'une vieille carte, avec la date et le lieu."]],
+ "Retranscrire des lettres ou documents anciens liés à un projet ou à des archives.",
+ ["Photographier le document bien à plat.","L'envoyer à Claude avec la question.","Comparer avec l'original pour les mots douteux."]);
+t("voix","Parler à Claude à voix haute","micro","#5B9A8C",
+ "Une vraie conversation orale, mains libres, comme au téléphone.",
+ "Beaucoup d'utilisateurs parlent à Claude en marchant ou en conduisant : ils réfléchissent à voix haute, dictent un texte, préparent une réunion. Claude répond à l'oral et garde tout par écrit.",
+ [["En voiture","Préparer le rendez-vous client sur le trajet."],["En marchant","Raconter ses idées en vrac, Claude les range en plan."],["Après une séance","Dicter ses impressions, Claude en fait un compte rendu."]],
+ "Dicter le compte rendu d'une séance photo juste après, dans la voiture.",
+ ["Ouvrir Claude sur le téléphone.","Toucher le bouton de voix.","Parler normalement, comme à une personne."]);
+t("photoquestion","Photographier pour comprendre","oeil","#5B7B9A",
+ "Une photo d'un objet, d'un écran ou d'un papier, et Claude explique.",
+ "Les pros prennent tout en photo : un message d'erreur, une étiquette, un schéma, un tableau blanc après une réunion. Claude lit l'image et explique, recopie ou résout le problème.",
+ [["Un écran bloqué","Photo de l'erreur : Claude dit quoi faire."],["Un tableau blanc","Les notes d'une réunion recopiées au propre."],["Un ticket de caisse","Les dépenses rangées dans un tableau."]],
+ "Photographier les réglages d'un appareil inconnu et demander comment s'en servir.",
+ ["Prendre la photo.","L'envoyer à Claude.","Poser la question en une phrase."]);
+t("jeuderole","S'entraîner avec Claude","bulle","#9A6B8F",
+ "Claude joue le client difficile, le jury ou le journaliste, pour vous préparer.",
+ "Des commerciaux, des formateurs et des candidats répètent avec Claude : il joue le rôle de l'autre personne, pose les questions gênantes, puis donne un retour sur vos réponses.",
+ [["La négociation","Claude joue un client qui trouve vos tarifs trop chers."],["L'entretien","Il joue un journaliste qui vous interviewe sur votre travail."],["La présentation","Il joue un jury et pose les questions pièges."]],
+ "Répéter un rendez-vous avec un client qui veut négocier le prix d'un reportage.",
+ ["Décrire la situation et la personne à jouer.","Répondre comme en vrai.","Demander à la fin ce qui était bien et ce qui était faible."]);
+t("contradicteur","L'avocat du diable","bulle","#B5655B",
+ "Demander à Claude de chercher les failles de votre idée, avant les autres.",
+ "Les chefs d'entreprise demandent à Claude d'attaquer leurs projets : où ça peut rater, ce qu'un concurrent ferait, ce qu'un client pourrait reprocher. On découvre les problèmes avant qu'ils coûtent cher.",
+ [["Un nouveau service","Toutes les raisons pour lesquelles il pourrait ne pas se vendre."],["Un tarif","Ce qu'un client pourrait trouver injuste."],["Un texte","Les phrases qui pourraient être mal comprises."]],
+ "Tester une nouvelle formule de l'École de Malet avant de l'annoncer.",
+ ["Expliquer votre idée.","Dire : « cherche toutes les failles, sans me ménager ».","Demander ensuite comment corriger chaque faille."]);
+t("decider","Prendre une décision","balance","#C8A15A",
+ "Peser le pour et le contre avec méthode, sans tourner en rond.",
+ "Face à un choix difficile, les pros demandent à Claude de poser toutes les options à plat, de chiffrer ce qui peut l'être et de montrer les conséquences de chaque chemin. La décision reste la leur, mais elle est plus claire.",
+ [["Investir","Acheter un nouvel objectif ou louer : le calcul sur deux ans."],["Choisir","Trois prestataires comparés sur un même tableau."],["Prioriser","Dix projets classés selon l'effort et ce qu'ils rapportent."]],
+ "Choisir les projets à garder ou à arrêter pour l'année prochaine.",
+ ["Lister les options.","Dire ce qui compte le plus pour vous.","Demander un tableau et une recommandation argumentée."]);
+t("idees","Trouver des idées","idee","#D97757",
+ "Noms, concepts, séries, cadeaux clients : cent idées en une minute.",
+ "Les créatifs se servent de Claude comme d'un partenaire d'idées : il en propose beaucoup, des sages et des folles, puis aide à creuser les meilleures. Le but n'est pas de tout prendre, mais de ne plus partir d'une page blanche.",
+ [["Un nom","Trente noms pour un atelier, avec la disponibilité du site à vérifier."],["Une série photo","Des concepts de séries personnelles autour d'un thème."],["Une campagne","Des idées de posts pour toute une saison."]],
+ "Des idées de séries photo personnelles pour une exposition.",
+ ["Donner le sujet et le ton voulu.","Demander « 30 idées, des plus sages aux plus audacieuses ».","Choisir les trois meilleures et demander de les développer."]);
+t("style","Écrire dans votre style","plume","#8C7A5B",
+ "Mails, textes, légendes : Claude écrit comme vous, pas comme un robot.",
+ "Les pros donnent à Claude quelques-uns de leurs textes. Il apprend le ton, l'humour, les tournures, et rédige ensuite des brouillons qu'on reconnaît. Il suffit de relire et d'ajuster.",
+ [["Les mails clients","Réponses aux demandes de devis, dans votre ton."],["Les textes du site","Pages réécrites, cohérentes entre elles."],["Les remerciements","Un petit mot personnalisé à chaque client après la livraison."]],
+ "Un brouillon de réponse prêt pour chaque demande de devis photo.",
+ ["Donner 5 à 10 textes que vous aimez.","Demander à Claude de décrire votre style.","L'utiliser pour chaque nouveau texte."]);
+t("tableaux","Tableaux et chiffres","graphique","#5B9A8C",
+ "Devis, comptes, statistiques : Claude calcule, range et explique.",
+ "Les gérants donnent à Claude leurs exports bancaires, leurs ventes ou leurs fichiers Excel. Il nettoie, calcule, fait des graphiques et répond à des questions simples comme « quel mois a le mieux marché ? ».",
+ [["Les comptes","Classer les dépenses de l'année par catégorie."],["Les ventes","Quels services rapportent le plus, et à quelle saison."],["Le devis","Un modèle de devis qui calcule tout seul."]],
+ "Voir quelles prestations du Studio rapportent le plus, mois par mois.",
+ ["Donner le fichier.","Poser une question simple.","Demander un graphique si c'est plus clair."]);
+t("formuler","Bien demander","bulle","#6B7A9A",
+ "La même demande, mieux formulée, donne un résultat bien meilleur.",
+ "Les utilisateurs avancés savent que Claude réussit mieux quand il a du contexte : pour qui, pourquoi, avec quel exemple, sous quelle forme. Ils lui demandent aussi de poser des questions avant de commencer.",
+ [["Le contexte","« Pour un client de 60 ans qui découvre la photo » change tout."],["L'exemple","Montrer un texte qu'on aime vaut mieux que le décrire."],["La question d'abord","« Pose-moi les questions utiles avant de commencer »."]],
+ "Ajouter à vos demandes : pour qui, dans quel but, et un exemple.",
+ ["Dire à qui le résultat est destiné.","Donner un exemple de ce que vous aimez.","Dire la forme voulue : liste, mail, tableau."]);
+t("demultiplier","Un contenu en dix","etoiles","#D97757",
+ "Une vidéo ou un texte devient posts, newsletter, article et sous-titres.",
+ "Les créateurs de contenu font un seul gros travail, puis demandent à Claude de le décliner partout : extraits pour Instagram, article de blog, newsletter, carrousel, résumé. Le même message, adapté à chaque endroit.",
+ [["Une interview","Devient cinq citations à poster, un article et une newsletter."],["Un cours","Devient une fiche résumé, un quiz et des posts."],["Une séance","Devient un article de blog et trois posts."]],
+ "Une vidéo de cours de l'École transformée en posts, fiche et newsletter.",
+ ["Donner le contenu de départ.","Lister les endroits où le publier.","Relire chaque version avant publication."]);
+t("eleves","Quiz et exercices pour élèves","outils","#9A8C5B",
+ "Des quiz, des exercices et des corrigés à partir de vos cours.",
+ "Des formateurs donnent leurs cours à Claude, qui fabrique des quiz, des exercices pratiques, des fiches de révision et même des corrections personnalisées des devoirs.",
+ [["Le quiz","Dix questions après chaque leçon, avec les explications."],["L'exercice","Une mission photo par semaine, avec les critères de réussite."],["La correction","Un retour personnalisé sur la photo rendue par chaque élève."]],
+ "Un quiz à la fin de chaque module de la formation École de Malet.",
+ ["Donner le cours.","Dire le niveau des élèves.","Demander quiz, exercices ou fiches."]);
+t("apprendre","Comprendre n'importe quel sujet","cerveau","#5B7B9A",
+ "Claude explique simplement, avec des images, puis vérifie que vous avez compris.",
+ "Les curieux et les pros qui changent de domaine demandent à Claude de leur apprendre un sujet pas à pas : fiscalité, droit à l'image, marketing. Il adapte le niveau et pose des questions pour vérifier.",
+ [["Le droit à l'image","Ce qu'on peut publier ou non, avec des cas concrets."],["Le statut","Différences entre les statuts d'entreprise, simplement."],["La technique","Comment marche un capteur, avec des comparaisons."]],
+ "Tout comprendre du droit à l'image pour vos publications.",
+ ["Dire le sujet et votre niveau.","Demander une explication simple avec des exemples.","Demander un petit quiz à la fin."]);
+t("administratif","Les papiers et les courriers","document","#7A8F7B",
+ "Comprendre un courrier officiel et répondre correctement.",
+ "Les indépendants confient à Claude les courriers qui font peur : impôts, URSSAF, assurances. Il explique ce qui est demandé, les délais, et prépare la réponse ou la réclamation.",
+ [["Un courrier des impôts","Ce qu'il veut dire et ce qu'il faut faire."],["Une réclamation","Une lettre claire et polie pour contester."],["Un dossier","La liste des pièces à fournir, cochée au fur et à mesure."]],
+ "Préparer une réponse à un courrier administratif qui vous laisse perplexe.",
+ ["Photographier le courrier.","Demander ce qu'il veut dire.","Demander un brouillon de réponse."]);
+t("avis","Écouter ses clients","bulle","#C8A15A",
+ "Lire des centaines d'avis ou de réponses et en tirer l'essentiel.",
+ "Les entreprises donnent à Claude tous leurs avis, mails clients ou réponses à des questionnaires. Il fait ressortir ce qui plaît, ce qui déçoit et ce qui revient le plus souvent.",
+ [["Les avis Google","Les trois compliments et les trois reproches les plus fréquents."],["Un questionnaire","Les réponses de 200 personnes résumées en une page."],["Les mails","Les questions que les clients posent toujours."]],
+ "Résumer les réponses d'un formulaire Tally en grandes tendances.",
+ ["Rassembler les avis ou réponses.","Les donner à Claude.","Demander les grandes tendances et des citations."]);
+t("petitsoutils","Ses petits outils maison","ecran","#6B7A9A",
+ "Des mini-programmes qui font en un clic ce qui prenait une heure.",
+ "Sans savoir programmer, des pros font créer par Claude de petits outils pour leur ordinateur : renommer des centaines de fichiers, redimensionner des photos, convertir des formats, créer des dossiers types.",
+ [["Les photos","Toutes les images réduites pour le web, en un clic."],["Les dossiers","Le même rangement créé pour chaque nouveau client."],["Les fichiers","300 fichiers renommés selon la date et le lieu."]],
+ "Un outil qui prépare automatiquement les photos d'une séance pour le web.",
+ ["Décrire la tâche répétitive.","Demander à Claude de la faire une fois.","Lui demander d'en faire un outil réutilisable."]);
+t("distance","Claude travaille pendant votre absence","horloge","#5B8C9A",
+ "Lancer un travail, partir, et suivre l'avancée depuis le téléphone.",
+ "Les utilisateurs avancés lancent un gros travail sur l'ordinateur, puis s'en vont. Claude continue seul, et on peut le suivre, répondre à ses questions ou donner une nouvelle consigne depuis le téléphone.",
+ [["Le soir","Lancer un tri de photos et voir le résultat le matin."],["En déplacement","Valider depuis le téléphone ce que Claude a préparé au bureau."],["Le long travail","Une recherche de plusieurs heures qui avance seule."]],
+ "Lancer le tri d'une séance avant de partir, et le valider depuis le téléphone.",
+ ["Lancer la tâche sur l'ordinateur.","Laisser l'ordinateur allumé.","Suivre depuis l'appli Claude du téléphone."]);
+t("verifier","Vérifier une information","loupe","#9A6B8F",
+ "Savoir si une info, une offre ou un mail est fiable.",
+ "Les pros demandent à Claude de vérifier : une rumeur, un chiffre, une offre trop belle, un mail suspect. Il cherche les sources, repère les signes d'arnaque et dit ce qui est sûr ou non.",
+ [["Un mail suspect","Les signes d'une tentative d'arnaque."],["Une offre","Cette proposition de partenariat est-elle sérieuse ?"],["Un chiffre","D'où vient ce chiffre et est-il juste ?"]],
+ "Vérifier un concours photo ou un appel à candidatures avant de payer l'inscription.",
+ ["Copier l'info ou faire une capture.","Demander : « est-ce fiable ? vérifie les sources ».","Lire les sources données."]);
+t("evenement","Organiser un événement","agenda","#B5655B",
+ "Une exposition, un atelier, un voyage : tout le plan et les listes.",
+ "Des organisateurs confient à Claude le plan complet : rétroplanning, budget, liste de matériel, mails aux invités, panneaux et programme. Rien n'est oublié et tout est daté.",
+ [["Une exposition","Du choix des tirages au vernissage, semaine par semaine."],["Un atelier","Le programme, le matériel et les mails aux inscrits."],["Un reportage à l'étranger","Le trajet, le matériel et les autorisations."]],
+ "Le rétroplanning complet d'une exposition photo.",
+ ["Décrire l'événement et la date.","Demander un plan semaine par semaine.","Faire ajouter les dates dans l'agenda."]);
+t("schemas","Schémas et cartes d'idées","liens","#5B9A8C",
+ "Transformer un projet confus en dessin clair.",
+ "Les pros demandent à Claude de dessiner : le parcours d'un client, l'organisation d'une équipe, une carte des idées, les étapes d'une formation. Un schéma vaut souvent mieux qu'une page de texte.",
+ [["Le parcours client","De la première demande à la livraison, en un dessin."],["La formation","Tous les modules et leurs liens."],["Le projet","Qui fait quoi et dans quel ordre."]],
+ "Le parcours d'un client du Studio, de la demande à la livraison des photos.",
+ ["Raconter le projet en vrac.","Demander « fais-en un schéma ».","Faire bouger ou renommer les cases."]);
+t("referencement","Être trouvé sur Google","site","#7A8F7B",
+ "Des pages que Google comprend, pour que les clients vous trouvent.",
+ "Les petites entreprises demandent à Claude d'analyser leur site : mots-clés, titres, descriptions, textes des images. Il corrige tout et propose des articles qui attirent les bons clients.",
+ [["L'audit","Ce qui empêche le site d'être bien placé."],["Les textes","Des titres et descriptions pour chaque page."],["Les articles","Des sujets que vos futurs clients cherchent vraiment."]],
+ "Une liste d'articles qui attireraient des clients pour des mariages.",
+ ["Donner l'adresse du site.","Dire quels clients vous voulez attirer.","Demander les corrections par ordre d'importance."]);
+t("accessibilite","Rendre accessible à tous","oeil","#9A8C5B",
+ "Descriptions d'images, sous-titres, textes faciles à lire.",
+ "Les organisations soignées demandent à Claude de rendre leurs contenus lisibles par tous : description des photos pour les personnes aveugles, sous-titres, version simplifiée des textes.",
+ [["Les photos","Une description courte et juste pour chaque image du site."],["Les vidéos","Des sous-titres pour regarder sans le son."],["Les textes","Une version facile à lire."]],
+ "Des descriptions d'images pour toutes les photos de votre site.",
+ ["Donner les images ou la page.","Demander une description pour chacune.","Les ajouter au site."]);
+t("mails","Le tri des mails","enveloppe","#5B7B9A",
+ "Une boîte de réception rangée, et des brouillons de réponse prêts.",
+ "Des dirigeants confient leur boîte mail à Claude : il trie, met de côté ce qui est urgent, prépare les réponses et range les factures. Ils n'ont plus qu'à relire et envoyer.",
+ [["Le tri","Urgent, à répondre, à lire plus tard, à jeter."],["Les réponses","Un brouillon prêt pour chaque mail important."],["Les pièces jointes","Les factures rangées dans le bon dossier."]],
+ "Chaque mail de client avec son brouillon de réponse prêt à relire.",
+ ["Demander à Claude de trier vos mails du jour.","Relire ses brouillons.","Envoyer ceux qui vous conviennent."]);
+t("traduire","Traduire et parler d'autres langues","bulle","#C8A15A",
+ "Traduire un site, un contrat ou un mail, en gardant le ton.",
+ "Les pros travaillent avec l'étranger grâce à Claude : traduction de sites et de contrats, réponses aux clients étrangers, préparation d'un appel. La traduction garde le style, pas seulement le sens.",
+ [["Le site","Les pages du site en anglais, dans le même ton."],["Le client étranger","Comprendre sa demande et lui répondre."],["Le voyage","Les phrases utiles pour un reportage à l'étranger."]],
+ "Une version anglaise de vos pages de prestations.",
+ ["Donner le texte.","Dire la langue et le ton.","Faire relire par un natif si c'est important."]);
+t("livre","Écrire un livre ou une formation","plume","#B5655B",
+ "Plan, chapitres, relecture : un compagnon pour les longs projets d'écriture.",
+ "Des auteurs et formateurs avancent avec Claude : il aide à bâtir le plan, à garder la cohérence entre les chapitres, relit, repère les répétitions et propose des exercices.",
+ [["Le plan","Un sommaire clair à partir de notes en vrac."],["La relecture","Répétitions, incohérences et passages flous repérés."],["La cohérence","Les mêmes termes et le même ton du début à la fin."]],
+ "Relire le manuel de l'École de Malet chapitre par chapitre.",
+ ["Donner le plan ou les notes.","Avancer un chapitre à la fois.","Demander une relecture complète à la fin."]);
+t("veille","Rester au courant","etoiles","#6B7A9A",
+ "Les nouveautés de votre métier, résumées pour vous.",
+ "Les pros demandent à Claude de surveiller leur domaine : nouveaux concours, tendances, nouveaux matériels, changements de loi. Il résume l'essentiel chaque semaine.",
+ [["Les concours","Les concours photo de la saison, avec dates et prix."],["Le matériel","Les nouveautés qui comptent vraiment."],["Les règles","Ce qui change pour les indépendants."]],
+ "La liste des concours photo à venir, avec les dates limites.",
+ ["Dire le sujet à surveiller.","Demander un résumé.","Si c'est utile, le faire refaire chaque semaine."]);
+t("prospection","Trouver des clients","cible","#D97757",
+ "Repérer les bons contacts et préparer des messages personnalisés.",
+ "Des indépendants demandent à Claude de trouver des partenaires possibles (lieux de mariage, agences, entreprises) et de préparer un message personnalisé pour chacun, à relire avant l'envoi.",
+ [["Les lieux","Les domaines de mariage de la région, avec leur site."],["Le message","Un mot personnalisé pour chacun, pas un copier-coller."],["Le suivi","Un tableau de qui a répondu et quand relancer."]],
+ "Une liste de lieux de réception avec un message de partenariat pour chacun.",
+ ["Décrire le client idéal.","Demander une liste avec sources.","Relire chaque message avant tout envoi."]);
+})();

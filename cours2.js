@@ -1,640 +1,644 @@
 window.COURS = window.COURS || {};
 
 window.COURS["jeuderole"] = [
-  { type: "marche", titre: "Comment ça marche", textes: [
-    "Claude peut jouer un rôle : un client qui trouve vos prix trop élevés, un journaliste curieux, un jury exigeant. Vous lui dites qui il est, ce qu'il veut et à quel point il doit être difficile. Ensuite, vous discutez avec lui comme avec la vraie personne.",
-    "L'intérêt, c'est de se tromper sans conséquence. Vous essayez une réponse, vous voyez comment elle est reçue, vous recommencez. Personne ne vous juge et vous pouvez répéter autant de fois que vous voulez.",
-    "À la fin, Claude sort de son rôle et vous fait un retour : ce qui était convaincant, ce qui sonnait faible, les phrases à garder. C'est cette partie qui fait progresser.",
-    "Sur le téléphone, vous pouvez même faire l'exercice à voix haute avec le mode vocal de l'appli Claude, ce qui ressemble davantage à une vraie conversation."
+  { type: "marche", titre: "Ce que ça fait", textes: [
+    "Claude joue une personne : client, journaliste, jury.",
+    "Vous lui donnez son rôle, ce qu'elle veut et son niveau de difficulté. Vous lui répondez comme à la vraie personne.",
+    "Vous pouvez recommencer autant de fois que vous voulez.",
+    "Quand vous dites « stop », Claude sort du rôle et fait un retour : ce qui convainc, ce qui est faible, les phrases à garder.",
+    "Sur le téléphone, le mode vocal de l'appli Claude permet de le faire à voix haute."
   ] },
-  { type: "conversation", titre: "Un exemple pas à pas", textes: ["Anne prépare un rendez-vous avec une entreprise qui veut un reportage photo, mais qui trouve le devis cher."],
+  { type: "conversation", titre: "Exemple", textes: ["Une entreprise trouve le devis d'un reportage photo trop cher."],
     echanges: [
       { qui: "vous", texte: "Joue le rôle d'une responsable communication d'une PME. Tu veux un reportage photo de tes équipes, mais mon devis de 1 200 euros te paraît trop cher. Sois polie mais ferme. Ne sors pas du rôle avant que je dise « stop »." },
-      { qui: "claude", texte: "Bonjour Anne. J'ai bien reçu votre devis, il est très clair. Honnêtement, nous avons eu une autre proposition à 700 euros. Qu'est-ce qui justifie une telle différence ?" },
+      { qui: "claude", texte: "Bonjour Anne. Nous avons reçu une autre proposition à 700 euros. Qu'est-ce qui justifie une telle différence ?" },
       { qui: "vous", texte: "Mon tarif comprend la préparation, une demi-journée sur place, la retouche de chaque photo et les droits d'utilisation pour vos réseaux et votre site." },
-      { qui: "claude", texte: "D'accord, mais les droits, on ne les a jamais payés à part. Et la retouche, est-ce vraiment nécessaire pour des photos d'équipe ?" },
+      { qui: "claude", texte: "Les droits, on ne les a jamais payés à part. Et la retouche, est-ce nécessaire pour des photos d'équipe ?" },
       { qui: "vous", texte: "Stop. Fais-moi un retour sur mes réponses." },
-      { qui: "claude", texte: "Votre première réponse liste ce qui est inclus, c'est bien. Mais vous n'avez pas parlé du résultat pour elle : des photos qui donnent envie de travailler chez eux. Essayez aussi de demander ce que comprend l'offre à 700 euros, au lieu de vous justifier." }
+      { qui: "claude", texte: "Vous listez ce qui est inclus, c'est bien. Il manque le résultat pour elle : des photos qui donnent envie de travailler chez eux. Demandez aussi ce que comprend l'offre à 700 euros au lieu de vous justifier." }
     ] },
-  { type: "etapes", titre: "Comment faire", textes: ["Une séance de répétition prend dix à vingt minutes."],
+  { type: "etapes", titre: "Comment faire", textes: ["Durée : dix à vingt minutes."],
     etapes: [
-      { titre: "Ouvrir une nouvelle conversation", texte: "Sur l'ordinateur ou le téléphone, commencez une conversation neuve pour que Claude ne mélange pas avec autre chose." },
-      { titre: "Décrire le rôle", texte: "Dites qui il joue, ce que cette personne veut, ce qui l'inquiète et son caractère : pressée, méfiante, sympathique." },
-      { titre: "Donner le cadre", texte: "Précisez la situation : un rendez-vous, un appel, une interview. Donnez les vrais chiffres si besoin, comme votre tarif." },
-      { titre: "Fixer la règle de sortie", texte: "Écrivez : « Reste dans ton rôle jusqu'à ce que je dise stop. » Sinon Claude risque de commenter trop tôt." },
-      { titre: "Répondre comme en vrai", texte: "Écrivez ou dites vos réponses comme vous le feriez face à la personne. Ne les préparez pas trop." },
-      { titre: "Demander le retour", texte: "Dites « stop » puis demandez ce qui a marché, ce qui était faible et une meilleure formulation." },
-      { titre: "Recommencer", texte: "Demandez de rejouer la scène en étant plus difficile, et comparez vos réponses." }
+      { titre: "Ouvrir une nouvelle conversation", texte: "Sur l'ordinateur ou le téléphone. Claude ne mélange pas avec autre chose." },
+      { titre: "Décrire le rôle", texte: "Qui il joue, ce que cette personne veut, ce qui l'inquiète, son caractère : pressée, méfiante, sympathique." },
+      { titre: "Donner le cadre", texte: "Rendez-vous, appel ou interview. Les vrais chiffres si besoin, comme votre tarif." },
+      { titre: "Fixer la règle de sortie", texte: "Écrivez : « Reste dans ton rôle jusqu'à ce que je dise stop. » Sinon Claude commente trop tôt." },
+      { titre: "Répondre comme en vrai", texte: "Écrivez ou dites vos réponses sans trop les préparer." },
+      { titre: "Demander le retour", texte: "Dites « stop », puis demandez ce qui a marché, ce qui était faible et une meilleure formulation." },
+      { titre: "Recommencer", texte: "Demandez de rejouer la scène plus difficile. Comparez vos réponses." }
     ] },
-  { type: "reels", titre: "Ils l'ont fait", textes: ["Des entreprises utilisent déjà Claude pour faire répéter leurs équipes."],
+  { type: "reels", titre: "Ils l'ont fait", textes: [],
     exemples: [
-      { qui: "Yoodli", quoi: "Cette plateforme d'entraînement fait jouer par Claude des clients et des acheteurs pour que les commerciaux répètent leurs rendez-vous importants. Selon l'étude de cas, les vendeurs qui s'entraînent au moins trois fois par semaine signent 23 % de contrats en plus.", source: "claude.com" }
+      { qui: "Yoodli", quoi: "Plateforme d'entraînement : Claude joue des clients et des acheteurs pour faire répéter les commerciaux. Selon l'étude de cas, les vendeurs qui s'entraînent au moins trois fois par semaine signent 23 % de contrats en plus.", source: "claude.com" }
     ] },
-  { type: "astuces", titre: "Les astuces des pros", textes: [], astuces: [
-    "Demandez trois niveaux de difficulté : facile, normal, très difficile.",
-    "Donnez à Claude les vraies objections que vous avez déjà entendues.",
-    "Demandez à la fin une liste de phrases prêtes à l'emploi pour le vrai rendez-vous.",
-    "Utilisez le mode vocal du téléphone pour vous entraîner à parler, pas seulement à écrire."
+  { type: "astuces", titre: "Astuces", textes: [], astuces: [
+    "Demandez trois niveaux : facile, normal, très difficile.",
+    "Donnez les vraies objections déjà entendues.",
+    "À la fin, demandez une liste de phrases prêtes pour le vrai rendez-vous.",
+    "Utilisez le mode vocal pour vous entraîner à parler."
   ] },
-  { type: "limites", titre: "Ce qu'il faut savoir", textes: [
-    "Claude imagine une personne : un vrai client peut réagir autrement. C'est un entraînement, pas une prédiction.",
-    "Il a tendance à être gentil. Si c'est trop facile, demandez-lui clairement d'être plus dur."
+  { type: "limites", titre: "Limites", textes: [
+    "Claude invente la réaction : un vrai client peut réagir autrement.",
+    "Il est souvent trop gentil. Demandez-lui d'être plus dur."
   ] },
-  { type: "exercice", titre: "À vous de jouer", textes: ["Préparez votre prochaine discussion de tarif avec un client."], phrase: "Joue un client qui trouve mon tarif de reportage photo trop cher. Sois ferme. Reste dans ton rôle jusqu'à ce que je dise stop, puis fais-moi un retour." }
+  { type: "exercice", titre: "À vous", textes: ["Votre prochaine discussion de tarif."], phrase: "Joue un client qui trouve mon tarif de reportage photo trop cher. Sois ferme. Reste dans ton rôle jusqu'à ce que je dise stop, puis fais-moi un retour." }
 ];
 
 window.COURS["contradicteur"] = [
-  { type: "marche", titre: "Comment ça marche", textes: [
-    "Quand on a une idée, on voit surtout ses qualités. Les autres, eux, voient tout de suite ses défauts. L'avocat du diable, c'est demander à Claude de jouer ces autres avant qu'ils n'existent.",
-    "Par défaut, Claude est encourageant. Il faut donc lui demander clairement d'attaquer : « Trouve tout ce qui peut rater. » Il cherche alors les points faibles : le prix, le public, le temps nécessaire, la concurrence, les risques juridiques.",
-    "Il peut aussi changer de point de vue : un client méfiant, un concurrent, un banquier, un comptable. Chacun voit des problèmes différents.",
-    "Vous ne devez pas tout accepter. Le but est d'avoir la liste des dangers, puis de décider lesquels sont sérieux et comment y répondre."
+  { type: "marche", titre: "Ce que ça fait", textes: [
+    "Claude cherche tout ce qui peut rater dans une idée : prix, public, temps, concurrence, risques juridiques.",
+    "Par défaut il encourage. Il faut écrire : « Trouve tout ce qui peut rater. »",
+    "Il peut prendre plusieurs points de vue : client méfiant, concurrent, banquier, comptable.",
+    "Vous obtenez une liste de risques. Vous décidez lesquels sont sérieux."
   ] },
-  { type: "conversation", titre: "Un exemple pas à pas", textes: ["Anne réfléchit à une nouvelle formation en ligne pour l'École de Malet."],
+  { type: "conversation", titre: "Exemple", textes: ["Une formation en ligne pour l'École de Malet."],
     echanges: [
       { qui: "vous", texte: "J'ai envie de lancer une formation en ligne à 290 euros sur la lumière naturelle en portrait. Sois l'avocat du diable : trouve tout ce qui peut rater." },
-      { qui: "claude", texte: "Voici les points faibles. Un : il existe beaucoup de vidéos gratuites sur ce sujet, qu'est-ce qui justifie 290 euros ? Deux : qui va l'acheter, des débutants ou des pros ? Trois : le temps de tournage et de montage. Quatre : comment les gens vont la découvrir." },
+      { qui: "claude", texte: "Un : beaucoup de vidéos gratuites existent sur ce sujet, qu'est-ce qui justifie 290 euros ? Deux : qui achète, débutants ou pros ? Trois : le temps de tournage et de montage. Quatre : comment les gens vont la découvrir." },
       { qui: "vous", texte: "Le point quatre m'inquiète. Que ferait un concurrent à ma place ?" },
-      { qui: "claude", texte: "Il offrirait probablement un petit module gratuit pour récolter des adresses mail, puis il vendrait la formation complète à ces personnes. Il montrerait aussi des avant-après d'élèves." },
+      { qui: "claude", texte: "Un petit module gratuit pour récolter des adresses mail, puis la vente de la formation complète à ces personnes. Des avant-après d'élèves." },
       { qui: "vous", texte: "Maintenant classe les risques du plus grave au moins grave, avec une solution pour chacun." },
-      { qui: "claude", texte: "Le plus grave est la visibilité : prévoyez une mini-formation gratuite. Ensuite le prix : ajoutez une correction personnalisée de photos. Enfin le temps : tournez d'abord un seul module pour tester." }
+      { qui: "claude", texte: "1. Visibilité : une mini-formation gratuite. 2. Prix : ajouter une correction personnalisée de photos. 3. Temps : tourner un seul module pour tester." }
     ] },
-  { type: "etapes", titre: "Comment faire", textes: ["À faire avant de vous lancer dans un projet, un prix ou une annonce."],
+  { type: "etapes", titre: "Comment faire", textes: ["Avant un projet, un prix ou une annonce."],
     etapes: [
-      { titre: "Décrire le projet", texte: "Expliquez votre idée en quelques phrases : quoi, pour qui, à quel prix, quand." },
-      { titre: "Demander l'attaque", texte: "Écrivez : « Sois l'avocat du diable. Ne sois pas gentil. Trouve tout ce qui peut rater. »" },
-      { titre: "Changer de regard", texte: "Demandez : « Et du point de vue d'un client ? d'un concurrent ? d'un comptable ? »" },
-      { titre: "Faire trier", texte: "Demandez de classer les risques du plus grave au moins grave." },
-      { titre: "Chercher les parades", texte: "Pour chaque risque important, demandez une solution simple." },
-      { titre: "Décider vous-même", texte: "Gardez ce qui vous semble juste. C'est vous qui connaissez votre métier." }
+      { titre: "Décrire le projet", texte: "Quoi, pour qui, à quel prix, quand." },
+      { titre: "Demander l'attaque", texte: "« Sois l'avocat du diable. Ne sois pas gentil. Trouve tout ce qui peut rater. »" },
+      { titre: "Changer de regard", texte: "« Et du point de vue d'un client ? d'un concurrent ? d'un comptable ? »" },
+      { titre: "Faire trier", texte: "Classer les risques du plus grave au moins grave." },
+      { titre: "Chercher les parades", texte: "Une solution simple pour chaque risque important." },
+      { titre: "Décider", texte: "Gardez ce qui s'applique à votre métier." }
     ] },
-  { type: "reels", titre: "Chez Anne", textes: ["Un usage proche de ce qu'Anne fait déjà."],
+  { type: "reels", titre: "Chez Anne", textes: [],
     exemples: [
-      { qui: "Anne", quoi: "Pour ses applis Android, comme Polski ou Santé de Sabi, Anne demande à Claude de les modifier puis de vérifier ce qui ne marche pas. Le même réflexe s'applique à une idée : la faire critiquer avant de la lancer.", source: "Chez Anne" }
+      { qui: "Anne", quoi: "Pour ses applis Android, comme Polski ou Santé de Sabi, Anne fait vérifier par Claude ce qui ne marche pas. Même méthode pour une idée : la faire critiquer avant de la lancer.", source: "Chez Anne" }
     ] },
-  { type: "astuces", titre: "Les astuces des pros", textes: [], astuces: [
-    "Dites explicitement « ne me flatte pas » : Claude sera plus franc.",
+  { type: "astuces", titre: "Astuces", textes: [], astuces: [
+    "Écrivez « ne me flatte pas ».",
     "Demandez « quelle est la question que je n'ai pas envie qu'on me pose ? ».",
-    "Faites l'exercice dans une conversation neuve, sans votre enthousiasme autour.",
-    "Demandez ensuite l'inverse : les trois meilleures raisons de le faire quand même."
+    "Faites-le dans une conversation neuve.",
+    "Demandez ensuite les trois meilleures raisons de le faire quand même."
   ] },
-  { type: "limites", titre: "Ce qu'il faut savoir", textes: [
-    "Claude ne connaît pas votre clientèle comme vous. Certaines critiques ne s'appliquent pas à votre cas.",
-    "Il peut trouver des problèmes à tout : une longue liste ne veut pas dire que l'idée est mauvaise. Regardez surtout les deux ou trois risques les plus graves."
+  { type: "limites", titre: "Limites", textes: [
+    "Claude ne connaît pas votre clientèle. Certaines critiques ne s'appliquent pas.",
+    "Il trouve des problèmes à tout. Regardez les deux ou trois risques les plus graves."
   ] },
-  { type: "exercice", titre: "À vous de jouer", textes: ["Prenez un projet qui vous tient à cœur en ce moment."], phrase: "Voici mon projet : [décrivez-le]. Sois l'avocat du diable, ne me flatte pas. Trouve tout ce qui peut rater, puis classe les risques du plus grave au moins grave." }
+  { type: "exercice", titre: "À vous", textes: ["Un projet en cours."], phrase: "Voici mon projet : [décrivez-le]. Sois l'avocat du diable, ne me flatte pas. Trouve tout ce qui peut rater, puis classe les risques du plus grave au moins grave." }
 ];
 
 window.COURS["decider"] = [
-  { type: "marche", titre: "Comment ça marche", textes: [
-    "Une décision difficile tourne souvent en rond dans la tête. Claude aide à la poser à plat : quelles sont les options, ce que chacune coûte, ce qu'elle rapporte, ce qu'elle risque.",
-    "Il peut faire un tableau simple avec des critères (argent, temps, plaisir, risque) et donner une note à chaque option. Il peut aussi calculer : combien de séances faut-il pour rembourser un achat ?",
-    "Il pose aussi de bonnes questions : « Que choisiriez-vous si l'argent n'était pas un problème ? » ou « Laquelle regretteriez-vous dans un an ? ».",
-    "La décision reste la vôtre. Claude rend seulement le choix plus clair."
+  { type: "marche", titre: "Ce que ça fait", textes: [
+    "Claude liste les options, avec pour chacune le coût, le gain et le risque.",
+    "Il fait un tableau avec vos critères (argent, temps, plaisir, risque) et note chaque option.",
+    "Il calcule : par exemple, combien de séances pour rembourser un achat.",
+    "Il pose des questions : « Laquelle regretteriez-vous dans un an ? »",
+    "Vous décidez."
   ] },
-  { type: "conversation", titre: "Un exemple pas à pas", textes: ["Anne hésite à acheter un nouvel objectif photo."],
+  { type: "conversation", titre: "Exemple", textes: ["Acheter ou louer un objectif photo."],
     echanges: [
       { qui: "vous", texte: "J'hésite entre acheter un objectif à 2 000 euros ou continuer à en louer un à 60 euros par jour quand j'en ai besoin. Je m'en sers environ deux jours par mois. Aide-moi à décider." },
-      { qui: "claude", texte: "Avec deux jours par mois, la location coûte environ 1 440 euros par an. L'achat est donc remboursé en un peu moins d'un an et demi. Combien de temps pensez-vous garder cet objectif ?" },
+      { qui: "claude", texte: "La location coûte environ 1 440 euros par an. L'achat est remboursé en un peu moins d'un an et demi. Combien de temps comptez-vous le garder ?" },
       { qui: "vous", texte: "Au moins cinq ans. Mais j'ai peur d'avoir moins de clients." },
-      { qui: "claude", texte: "Alors comparons trois cas : vous l'utilisez autant, deux fois moins, ou deux fois plus. Même deux fois moins, l'achat devient rentable en un peu moins de trois ans. Le vrai risque est donc la trésorerie au moment de l'achat." },
+      { qui: "claude", texte: "Avec deux fois moins d'usage, l'achat est rentable en un peu moins de trois ans. Le vrai risque est la trésorerie au moment de l'achat." },
       { qui: "vous", texte: "Fais-moi un tableau récapitulatif." },
-      { qui: "claude", texte: "Voici le tableau : coût sur cinq ans, souplesse, disponibilité le jour J, risque. L'achat gagne sur le coût et la disponibilité, la location sur la souplesse. Si votre trésorerie le permet, l'achat semble plus raisonnable." }
+      { qui: "claude", texte: "Critères : coût sur cinq ans, souplesse, disponibilité le jour J, risque. L'achat gagne sur le coût et la disponibilité, la location sur la souplesse. Si la trésorerie le permet : achat." }
     ] },
-  { type: "etapes", titre: "Comment faire", textes: ["Une méthode simple pour toutes les décisions."],
+  { type: "etapes", titre: "Comment faire", textes: [],
     etapes: [
-      { titre: "Poser la question", texte: "Écrivez votre choix en une phrase : « J'hésite entre A et B. »" },
-      { titre: "Donner les chiffres", texte: "Ajoutez les prix, les durées, les fréquences que vous connaissez. Plus c'est précis, plus le calcul est juste." },
-      { titre: "Dire ce qui compte pour vous", texte: "Par exemple : gagner du temps, garder de la liberté, ne pas prendre de risque." },
-      { titre: "Demander un tableau", texte: "Demandez un tableau avec les options en colonnes et vos critères en lignes." },
-      { titre: "Tester des scénarios", texte: "Demandez : « Et si ça se passe moins bien que prévu ? » pour voir le pire cas." },
-      { titre: "Choisir", texte: "Lisez, laissez reposer si besoin, et tranchez. Claude ne décide pas à votre place." }
+      { titre: "Poser la question", texte: "En une phrase : « J'hésite entre A et B. »" },
+      { titre: "Donner les chiffres", texte: "Prix, durées, fréquences. Plus c'est précis, plus le calcul est juste." },
+      { titre: "Dire ce qui compte", texte: "Par exemple : gagner du temps, garder de la liberté, ne pas prendre de risque." },
+      { titre: "Demander un tableau", texte: "Options en colonnes, critères en lignes." },
+      { titre: "Tester le pire cas", texte: "« Et si ça se passe moins bien que prévu ? »" },
+      { titre: "Choisir", texte: "Claude ne décide pas à votre place." }
     ] },
-  { type: "astuces", titre: "Les astuces des pros", textes: [], astuces: [
+  { type: "astuces", titre: "Astuces", textes: [], astuces: [
     "Demandez à Claude de vous poser des questions avant de répondre.",
-    "Ajoutez une option à laquelle vous n'aviez pas pensé : « Y a-t-il une troisième voie ? ».",
-    "Demandez le pire cas et le meilleur cas pour chaque option.",
-    "Notez la décision et ses raisons dans Obsidian pour vous en souvenir plus tard."
+    "Demandez « Y a-t-il une troisième voie ? ».",
+    "Demandez le pire et le meilleur cas pour chaque option.",
+    "Notez la décision et ses raisons dans Obsidian."
   ] },
-  { type: "limites", titre: "Ce qu'il faut savoir", textes: [
-    "Les calculs dépendent des chiffres que vous donnez. Un chiffre faux donne une conclusion fausse.",
-    "Pour une décision juridique, fiscale ou médicale importante, Claude aide à préparer les questions, mais il faut l'avis d'un professionnel."
+  { type: "limites", titre: "Limites", textes: [
+    "Un chiffre faux donne une conclusion fausse.",
+    "Décision juridique, fiscale ou médicale importante : Claude prépare les questions, un professionnel donne l'avis."
   ] },
-  { type: "exercice", titre: "À vous de jouer", textes: ["Choisissez une décision que vous repoussez."], phrase: "J'hésite entre [option A] et [option B]. Pose-moi d'abord trois questions, puis fais-moi un tableau avec le pour, le contre et le coût de chaque option." }
+  { type: "exercice", titre: "À vous", textes: ["Une décision que vous repoussez."], phrase: "J'hésite entre [option A] et [option B]. Pose-moi d'abord trois questions, puis fais-moi un tableau avec le pour, le contre et le coût de chaque option." }
 ];
 
 window.COURS["idees"] = [
-  { type: "marche", titre: "Comment ça marche", textes: [
-    "Claude peut proposer beaucoup d'idées très vite : des noms, des thèmes de séance photo, des titres, des cadeaux pour vos clients. Il ne se fatigue pas et ne se censure pas si vous lui demandez des idées folles.",
-    "La bonne méthode se fait en deux temps. D'abord on demande la quantité : vingt ou trente idées. Ensuite on choisit les trois meilleures et on demande à Claude de les creuser.",
-    "Plus vous donnez de contexte (votre style, votre public, votre budget), plus les idées vous ressemblent. Sans contexte, elles sont banales.",
-    "Le but n'est pas de tout prendre. C'est de ne plus partir d'une page blanche."
+  { type: "marche", titre: "Ce que ça fait", textes: [
+    "Claude propose beaucoup d'idées vite : noms, thèmes de séance, titres, cadeaux clients.",
+    "Méthode en deux temps : demander 20 ou 30 idées, puis faire développer les trois meilleures.",
+    "Sans contexte (style, public, budget), les idées sont banales."
   ] },
-  { type: "conversation", titre: "Un exemple pas à pas", textes: ["Anne cherche une nouvelle série de posts pour Tabous Cathos."],
+  { type: "conversation", titre: "Exemple", textes: ["Une nouvelle série de posts pour Tabous Cathos."],
     echanges: [
       { qui: "vous", texte: "Pour mon compte Instagram Tabous Cathos, qui publie des témoignages, donne-moi 20 idées de séries de posts en plus des témoignages. Mélange idées sages et idées osées." },
-      { qui: "claude", texte: "Voici 20 idées. Par exemple : « Ce qu'on m'a dit au catéchisme », une série de questions-réponses avec un théologien, des chiffres clés en grand format, « Un mot, une histoire », des sondages en story…" },
+      { qui: "claude", texte: "Par exemple : « Ce qu'on m'a dit au catéchisme », questions-réponses avec un théologien, chiffres clés en grand format, « Un mot, une histoire », sondages en story…" },
       { qui: "vous", texte: "J'aime « Un mot, une histoire ». Développe-la." },
-      { qui: "claude", texte: "Chaque post part d'un mot fort, comme « pureté » ou « péché ». Première image : le mot en grand. Images suivantes : un court extrait de témoignage qui l'illustre. Dernière image : une question aux lecteurs." },
+      { qui: "claude", texte: "Chaque post part d'un mot fort, comme « pureté » ou « péché ». Image 1 : le mot en grand. Images suivantes : un court extrait de témoignage. Dernière image : une question aux lecteurs." },
       { qui: "vous", texte: "Donne-moi les dix premiers mots." },
-      { qui: "claude", texte: "Pureté, péché, honte, silence, pardon, obéissance, corps, secret, confession, liberté. Je vous conseille de commencer par « silence », qui résume bien le projet." }
+      { qui: "claude", texte: "Pureté, péché, honte, silence, pardon, obéissance, corps, secret, confession, liberté. Commencez par « silence »." }
     ] },
-  { type: "etapes", titre: "Comment faire", textes: ["Une séance d'idées prend cinq minutes."],
+  { type: "etapes", titre: "Comment faire", textes: ["Durée : cinq minutes."],
     etapes: [
-      { titre: "Donner le sujet", texte: "Dites ce que vous cherchez : un nom, un thème, un cadeau, un titre." },
-      { titre: "Donner le contexte", texte: "Ajoutez pour qui c'est, votre style, votre budget, ce que vous n'aimez pas." },
-      { titre: "Demander la quantité", texte: "Demandez un nombre précis, comme 20 ou 30 idées, en mélangeant sages et folles." },
-      { titre: "Choisir", texte: "Repérez deux ou trois idées qui vous plaisent, même à moitié." },
-      { titre: "Creuser", texte: "Demandez de développer, de mélanger deux idées ou d'en proposer des variantes." },
-      { titre: "Passer à l'action", texte: "Demandez les premières étapes concrètes pour réaliser l'idée retenue." }
+      { titre: "Donner le sujet", texte: "Un nom, un thème, un cadeau, un titre." },
+      { titre: "Donner le contexte", texte: "Pour qui, votre style, votre budget, ce que vous n'aimez pas." },
+      { titre: "Demander un nombre", texte: "20 ou 30 idées, sages et folles mélangées." },
+      { titre: "Choisir", texte: "Deux ou trois idées qui plaisent, même à moitié." },
+      { titre: "Creuser", texte: "Développer, mélanger deux idées, demander des variantes." },
+      { titre: "Passer à l'action", texte: "Demander les premières étapes concrètes." }
     ] },
-  { type: "reels", titre: "Chez Anne", textes: ["Anne s'en sert déjà."],
+  { type: "reels", titre: "Chez Anne", textes: [],
     exemples: [
-      { qui: "Anne", quoi: "Pour les visuels Tabous Cathos créés dans Canva à partir des témoignages reçus sur Tally, Claude propose des mises en page et des titres, qu'Anne choisit et fait ajuster.", source: "Chez Anne" }
+      { qui: "Anne", quoi: "Pour les visuels Tabous Cathos créés dans Canva à partir des témoignages Tally, Claude propose mises en page et titres. Anne choisit et fait ajuster.", source: "Chez Anne" }
     ] },
-  { type: "astuces", titre: "Les astuces des pros", textes: [], astuces: [
+  { type: "astuces", titre: "Astuces", textes: [], astuces: [
     "Demandez des idées « que personne n'aurait osé proposer ».",
-    "Dites ce que vous n'aimez pas : Claude évitera ce style.",
-    "Demandez de mélanger deux idées pour en créer une troisième.",
-    "Gardez une note des idées non utilisées : elles serviront plus tard."
+    "Dites ce que vous n'aimez pas.",
+    "Demandez de mélanger deux idées.",
+    "Gardez les idées non utilisées dans une note."
   ] },
-  { type: "limites", titre: "Ce qu'il faut savoir", textes: [
-    "Les premières idées sont souvent les plus évidentes. Demandez-en d'autres pour aller plus loin.",
-    "Pour un nom de marque, vérifiez toujours qu'il n'est pas déjà pris ou déposé avant de l'utiliser."
+  { type: "limites", titre: "Limites", textes: [
+    "Les premières idées sont les plus évidentes. Demandez-en d'autres.",
+    "Nom de marque : vérifiez qu'il n'est pas déjà pris ou déposé."
   ] },
-  { type: "exercice", titre: "À vous de jouer", textes: ["Trouvez une idée de cadeau pour vos clients de fin d'année."], phrase: "Je suis photographe. Donne-moi 20 idées de petits cadeaux pour remercier mes clients, budget 10 euros chacun, des sages et des originales." }
+  { type: "exercice", titre: "À vous", textes: ["Cadeaux clients de fin d'année."], phrase: "Je suis photographe. Donne-moi 20 idées de petits cadeaux pour remercier mes clients, budget 10 euros chacun, des sages et des originales." }
 ];
 
 window.COURS["style"] = [
-  { type: "marche", titre: "Comment ça marche", textes: [
-    "Sans indication, Claude écrit de façon correcte mais neutre. Pour qu'il écrive comme vous, il faut lui montrer comment vous écrivez.",
-    "Vous lui donnez quelques-uns de vos textes : des mails, des légendes Instagram, un article. Il repère votre ton, votre humour, la longueur de vos phrases, les mots que vous aimez.",
-    "Dans l'appli Claude, il existe une fonction de styles : on peut créer un style personnalisé à partir d'exemples de textes, puis le choisir quand on écrit. On peut aussi simplement coller ses exemples au début de la conversation.",
-    "Claude prépare ensuite des brouillons. Vous relisez et ajustez : c'est plus rapide que d'écrire seule, et ça vous ressemble."
+  { type: "marche", titre: "Ce que ça fait", textes: [
+    "Sans exemple, Claude écrit de façon neutre.",
+    "Avec quelques-uns de vos textes (mails, légendes, article), il repère votre ton, votre humour, la longueur de vos phrases, vos mots.",
+    "Deux façons : coller vos exemples au début de la conversation, ou créer un style personnalisé dans l'appli Claude et le choisir quand vous écrivez.",
+    "Claude fait le brouillon. Vous relisez et ajustez."
   ] },
-  { type: "conversation", titre: "Un exemple pas à pas", textes: ["Anne veut des légendes Instagram avec son humour."],
+  { type: "conversation", titre: "Exemple", textes: ["Légendes Instagram."],
     echanges: [
       { qui: "vous", texte: "Voici cinq de mes légendes Instagram. Étudie mon style : ton, humour, longueur, titres." },
-      { qui: "claude", texte: "Votre style : un titre court en majuscules, de l'autodérision, des phrases courtes, une chute drôle à la fin, et pas d'identification d'autres comptes." },
+      { qui: "claude", texte: "Titre court en majuscules, autodérision, phrases courtes, chute drôle, pas d'identification d'autres comptes." },
       { qui: "vous", texte: "Écris une légende dans ce style pour une photo de mariage sous la pluie." },
       { qui: "claude", texte: "MARIÉS, MOUILLÉS. Ils voulaient du soleil. Ils ont eu mieux : un parapluie, un fou rire et zéro brushing. Le bonheur ne craint pas l'eau." },
       { qui: "vous", texte: "Bien, mais un peu moins poétique à la fin." },
       { qui: "claude", texte: "MARIÉS, MOUILLÉS. Ils voulaient du soleil. Ils ont eu un parapluie, un fou rire et zéro brushing. Le coiffeur pleure encore." }
     ] },
-  { type: "etapes", titre: "Comment faire", textes: ["À préparer une fois, puis à réutiliser."],
+  { type: "etapes", titre: "Comment faire", textes: [],
     etapes: [
-      { titre: "Rassembler vos textes", texte: "Choisissez trois à dix textes que vous aimez et qui vous ressemblent." },
-      { titre: "Les donner à Claude", texte: "Collez-les dans la conversation ou joignez-les en fichier." },
-      { titre: "Demander l'analyse", texte: "Demandez : « Décris mon style en quelques points. » Corrigez si quelque chose est faux." },
-      { titre: "Enregistrer le style", texte: "Dans les réglages de style de l'appli, vous pouvez créer un style personnalisé avec ces exemples, pour ne plus les recoller." },
-      { titre: "Demander un texte", texte: "Donnez le sujet : un mail, une légende, une présentation." },
-      { titre: "Ajuster", texte: "Dites ce qui ne va pas : « plus court », « moins sérieux », « sans ce mot »." }
+      { titre: "Rassembler vos textes", texte: "Trois à dix textes qui vous ressemblent." },
+      { titre: "Les donner à Claude", texte: "Collez-les ou joignez-les en fichier." },
+      { titre: "Demander l'analyse", texte: "« Décris mon style en quelques points. » Corrigez ce qui est faux." },
+      { titre: "Enregistrer le style", texte: "Dans les réglages de style de l'appli, créez un style personnalisé avec ces exemples." },
+      { titre: "Demander un texte", texte: "Donnez le sujet : mail, légende, présentation." },
+      { titre: "Ajuster", texte: "« plus court », « moins sérieux », « sans ce mot »." }
     ] },
-  { type: "reels", titre: "Ils l'ont fait", textes: ["Une fonction officielle de Claude."],
+  { type: "reels", titre: "Ils l'ont fait", textes: [],
     exemples: [
-      { qui: "Anthropic (fonction Styles)", quoi: "Depuis fin 2024, l'appli Claude permet de créer un style personnalisé en lui donnant des exemples de vos propres textes. Claude reprend ensuite votre façon d'écrire dans ses réponses.", source: "anthropic.com" },
-      { qui: "Anne", quoi: "Les légendes Instagram d'Anne suivent des règles qu'elle a données à Claude : son humour, des titres en majuscules, jamais d'identification d'autres comptes.", source: "Chez Anne" }
+      { qui: "Anthropic (fonction Styles)", quoi: "Depuis fin 2024, l'appli Claude permet de créer un style personnalisé à partir d'exemples de vos textes.", source: "anthropic.com" },
+      { qui: "Anne", quoi: "Les légendes Instagram d'Anne suivent ses règles données à Claude : son humour, titres en majuscules, jamais d'identification d'autres comptes.", source: "Chez Anne" }
     ] },
-  { type: "astuces", titre: "Les astuces des pros", textes: [], astuces: [
+  { type: "astuces", titre: "Astuces", textes: [], astuces: [
     "Donnez aussi un exemple de ce que vous ne voulez pas.",
-    "Faites un style par usage : un pour les mails clients, un pour Instagram.",
-    "Demandez trois versions et prenez le meilleur de chacune.",
-    "Relisez toujours à voix haute : votre oreille repère ce qui ne sonne pas comme vous."
+    "Un style par usage : mails clients, Instagram.",
+    "Demandez trois versions et combinez.",
+    "Relisez à voix haute."
   ] },
-  { type: "limites", titre: "Ce qu'il faut savoir", textes: [
-    "Claude imite, mais il peut exagérer vos tics d'écriture. Relisez toujours.",
-    "Il peut se tromper sur un fait ou une date. Vérifiez ce qui doit être exact avant de publier."
+  { type: "limites", titre: "Limites", textes: [
+    "Claude peut exagérer vos tics d'écriture.",
+    "Il peut se tromper sur un fait ou une date. Vérifiez avant de publier."
   ] },
-  { type: "exercice", titre: "À vous de jouer", textes: ["Copiez trois de vos dernières légendes avant d'envoyer cette phrase."], phrase: "Voici trois de mes légendes. Décris mon style en quelques points, puis écris une légende dans ce style pour une photo de portrait en studio." }
+  { type: "exercice", titre: "À vous", textes: ["Copiez trois de vos dernières légendes avant d'envoyer."], phrase: "Voici trois de mes légendes. Décris mon style en quelques points, puis écris une légende dans ce style pour une photo de portrait en studio." }
 ];
 
 window.COURS["tableaux"] = [
-  { type: "marche", titre: "Comment ça marche", textes: [
-    "Claude sait lire des fichiers de chiffres : un export de banque, un tableau Excel, une liste de ventes. Vous le joignez à la conversation et vous posez vos questions en français.",
-    "Pour les calculs, Claude écrit et lance un petit programme en coulisses. Les résultats sont donc calculés, pas devinés. Il peut ensuite faire des graphiques et créer un vrai fichier Excel que vous téléchargez.",
-    "Il sait aussi nettoyer : enlever les doublons, ranger par catégories, corriger des dates mal écrites.",
-    "Vous pouvez poser des questions simples : « Quel mois a le mieux marché ? », « Combien j'ai dépensé en matériel ? », « Fais-moi un devis type »."
+  { type: "marche", titre: "Ce que ça fait", textes: [
+    "Claude lit les fichiers de chiffres : export de banque, Excel, CSV, liste de ventes.",
+    "Il calcule avec un petit programme qu'il lance lui-même : les résultats sont calculés, pas devinés.",
+    "Il fait des graphiques et crée un vrai fichier Excel à télécharger.",
+    "Il nettoie : doublons, catégories, dates mal écrites.",
+    "Questions possibles : « Quel mois a le mieux marché ? », « Combien j'ai dépensé en matériel ? »"
   ] },
-  { type: "conversation", titre: "Un exemple pas à pas", textes: ["Anne veut comprendre son année au studio."],
+  { type: "conversation", titre: "Exemple", textes: ["Bilan d'une année au studio. Chiffres imaginaires."],
     echanges: [
       { qui: "vous", texte: "Voici l'export de mes factures 2026 en fichier Excel. Quels sont mes trois meilleurs mois ?" },
-      { qui: "claude", texte: "J'ai lu 142 factures. Vos trois meilleurs mois sont juin, septembre et mai. Juin représente à lui seul 16 % du chiffre d'affaires de l'année, surtout grâce aux mariages." },
+      { qui: "claude", texte: "142 factures lues. Juin, septembre, mai. Juin fait 16 % du chiffre d'affaires de l'année, surtout grâce aux mariages." },
       { qui: "vous", texte: "Fais un graphique par type de prestation." },
-      { qui: "claude", texte: "Voici le graphique. Les mariages font 45 % du total, les portraits 25 %, les formations 20 % et les entreprises 10 %." },
+      { qui: "claude", texte: "Mariages 45 %, portraits 25 %, formations 20 %, entreprises 10 %." },
       { qui: "vous", texte: "Crée-moi un fichier Excel avec le détail par mois." },
-      { qui: "claude", texte: "Le fichier est prêt à télécharger. Il contient un onglet par trimestre et un onglet récapitulatif avec les formules de total." }
+      { qui: "claude", texte: "Fichier prêt : un onglet par trimestre et un onglet récapitulatif avec les formules de total." }
     ] },
-  { type: "etapes", titre: "Comment faire", textes: ["Les chiffres de cet exemple sont imaginaires : ils dépendent de votre fichier."],
+  { type: "etapes", titre: "Comment faire", textes: [],
     etapes: [
-      { titre: "Exporter vos chiffres", texte: "Depuis votre banque ou votre logiciel de factures, téléchargez un fichier Excel ou CSV." },
-      { titre: "Joindre le fichier", texte: "Dans la conversation, utilisez le trombone ou le bouton plus pour ajouter le fichier." },
-      { titre: "Vérifier la lecture", texte: "Demandez d'abord : « Résume ce que contient ce fichier. » Vous voyez s'il a bien compris." },
-      { titre: "Poser vos questions", texte: "Une question à la fois, en mots simples." },
-      { titre: "Demander un graphique", texte: "Demandez « fais un graphique » : il s'affiche dans la conversation." },
-      { titre: "Récupérer un fichier", texte: "Demandez « crée-moi un fichier Excel » pour le télécharger et le garder." }
+      { titre: "Exporter vos chiffres", texte: "Depuis la banque ou le logiciel de factures : fichier Excel ou CSV." },
+      { titre: "Joindre le fichier", texte: "Trombone ou bouton plus dans la conversation." },
+      { titre: "Vérifier la lecture", texte: "« Résume ce que contient ce fichier. »" },
+      { titre: "Poser vos questions", texte: "Une à la fois." },
+      { titre: "Demander un graphique", texte: "« Fais un graphique. » Il s'affiche dans la conversation." },
+      { titre: "Récupérer un fichier", texte: "« Crée-moi un fichier Excel. »" }
     ] },
-  { type: "reels", titre: "Ils l'ont fait", textes: ["Une fonction officielle de Claude."],
+  { type: "reels", titre: "Ils l'ont fait", textes: [],
     exemples: [
-      { qui: "Anthropic (création de fichiers)", quoi: "Anthropic a annoncé en 2025 que Claude peut créer et modifier de vrais fichiers Excel, Word, PowerPoint et PDF, avec des formules qui fonctionnent, à partir de données que vous lui donnez.", source: "anthropic.com" }
+      { qui: "Anthropic (création de fichiers)", quoi: "Depuis 2025, Claude crée et modifie de vrais fichiers Excel, Word, PowerPoint et PDF, avec des formules qui fonctionnent.", source: "anthropic.com" }
     ] },
-  { type: "astuces", titre: "Les astuces des pros", textes: [], astuces: [
-    "Enlevez les informations inutiles ou sensibles avant d'envoyer le fichier.",
-    "Demandez à Claude d'expliquer comment il a calculé un chiffre.",
-    "Comparez deux années en joignant deux fichiers.",
-    "Demandez un modèle de devis réutilisable avec vos tarifs."
+  { type: "astuces", titre: "Astuces", textes: [], astuces: [
+    "Enlevez les informations inutiles ou sensibles avant d'envoyer.",
+    "Demandez comment un chiffre a été calculé.",
+    "Joignez deux fichiers pour comparer deux années.",
+    "Demandez un modèle de devis avec vos tarifs."
   ] },
-  { type: "limites", titre: "Ce qu'il faut savoir", textes: [
-    "Vérifiez toujours un ou deux chiffres à la main, surtout avant de les donner à un comptable.",
-    "Claude n'est pas un expert-comptable : pour la déclaration d'impôts, il aide à préparer, pas à remplacer.",
-    "Les fichiers très gros ou mal rangés peuvent être mal lus. Commencez par un fichier simple."
+  { type: "limites", titre: "Limites", textes: [
+    "Vérifiez un ou deux chiffres à la main, surtout avant de les donner au comptable.",
+    "Déclaration d'impôts : Claude aide à préparer, ne remplace pas l'expert-comptable.",
+    "Fichiers très gros ou mal rangés : lecture moins fiable. Commencez simple."
   ] },
-  { type: "exercice", titre: "À vous de jouer", textes: ["Exportez un relevé de compte de trois mois, puis joignez-le."], phrase: "Voici mon relevé. Range mes dépenses par catégorie et dis-moi où je dépense le plus. Fais un graphique." }
+  { type: "exercice", titre: "À vous", textes: ["Joignez un relevé de compte de trois mois."], phrase: "Voici mon relevé. Range mes dépenses par catégorie et dis-moi où je dépense le plus. Fais un graphique." }
 ];
 
 window.COURS["formuler"] = [
-  { type: "marche", titre: "Comment ça marche", textes: [
-    "Claude ne lit pas dans les pensées. S'il manque une information, il la devine, et il devine souvent de façon trop générale. Une demande précise donne un résultat précis.",
-    "Une bonne demande contient quatre choses : pour qui, pourquoi, avec quel exemple, sous quelle forme. Par exemple : « Pour mes élèves débutants, pour qu'ils révisent, comme cette fiche, en une page. »",
-    "Le meilleur réflexe : demander à Claude de vous poser des questions avant de commencer. Il repère lui-même ce qui manque.",
-    "Et si le résultat ne convient pas, on ne recommence pas tout : on dit ce qui ne va pas, et il corrige."
+  { type: "marche", titre: "Ce que ça fait", textes: [
+    "Une information manquante, Claude la devine, souvent de façon trop générale.",
+    "Une bonne demande dit : pour qui, pourquoi, avec quel exemple, sous quelle forme.",
+    "Exemple : « Pour mes élèves débutants, pour qu'ils révisent, comme cette fiche, en une page. »",
+    "Ajoutez : « Pose-moi d'abord les questions qui te manquent. »",
+    "Résultat raté : dites ce qui ne va pas, Claude corrige. Inutile de tout recommencer."
   ] },
-  { type: "conversation", titre: "Un exemple pas à pas", textes: ["La même demande, mal puis bien formulée."],
+  { type: "conversation", titre: "Exemple", textes: ["La même demande, mal puis bien formulée."],
     echanges: [
       { qui: "vous", texte: "Écris un mail pour une cliente." },
-      { qui: "claude", texte: "Bonjour Madame, je me permets de revenir vers vous… (un mail très général, sans rapport avec votre situation)." },
+      { qui: "claude", texte: "Bonjour Madame, je me permets de revenir vers vous… (mail général, sans rapport avec votre situation)." },
       { qui: "vous", texte: "Recommence. C'est pour une cliente de mariage qui n'a pas payé le solde de 600 euros depuis un mois. Ton aimable mais clair. Court. Pose-moi d'abord les questions qui te manquent." },
-      { qui: "claude", texte: "Trois questions : quelle était la date du mariage ? Avez-vous déjà relancé ? Voulez-vous rappeler que les photos en haute définition seront envoyées après le paiement ?" },
+      { qui: "claude", texte: "Date du mariage ? Déjà relancée ? Faut-il rappeler que les photos en haute définition seront envoyées après le paiement ?" },
       { qui: "vous", texte: "Mariage le 12 octobre, pas encore relancé, et oui pour les photos." },
-      { qui: "claude", texte: "Voici un mail de cinq lignes : un rappel aimable du solde, les moyens de paiement, et l'envoi des photos dès réception." }
+      { qui: "claude", texte: "Mail de cinq lignes : rappel du solde, moyens de paiement, envoi des photos dès réception." }
     ] },
-  { type: "etapes", titre: "Comment faire", textes: ["Une méthode à garder en tête pour chaque demande."],
+  { type: "etapes", titre: "Comment faire", textes: [],
     etapes: [
-      { titre: "Dire le but", texte: "Commencez par ce que vous voulez obtenir et pourquoi." },
-      { titre: "Dire pour qui", texte: "Un client, des élèves, Instagram, vous-même : le ton change." },
-      { titre: "Donner un exemple", texte: "Collez un texte que vous aimez ou joignez un fichier modèle." },
-      { titre: "Préciser la forme", texte: "Longueur, liste ou texte, tableau, tutoiement ou vouvoiement." },
-      { titre: "Demander des questions", texte: "Ajoutez : « Pose-moi d'abord les questions qui te manquent. »" },
-      { titre: "Corriger au lieu de recommencer", texte: "Dites précisément ce qui ne va pas : « plus court », « moins formel »." }
+      { titre: "Dire le but", texte: "Ce que vous voulez obtenir et pourquoi." },
+      { titre: "Dire pour qui", texte: "Client, élèves, Instagram, vous-même." },
+      { titre: "Donner un exemple", texte: "Un texte que vous aimez ou un fichier modèle." },
+      { titre: "Préciser la forme", texte: "Longueur, liste ou texte, tableau, tu ou vous." },
+      { titre: "Demander ses questions", texte: "« Pose-moi d'abord les questions qui te manquent. »" },
+      { titre: "Corriger", texte: "« plus court », « moins formel »." }
     ] },
-  { type: "reels", titre: "Chez Anne", textes: ["Anne le pratique déjà."],
+  { type: "reels", titre: "Chez Anne", textes: [],
     exemples: [
-      { qui: "Anne", quoi: "Anne a écrit pour Claude des consignes durables : réponses courtes, mots simples, une seule question à la fois. Claude les lit au début de chaque conversation, ce qui évite de les répéter.", source: "Chez Anne" }
+      { qui: "Anne", quoi: "Anne a écrit pour Claude des consignes durables : réponses courtes, mots simples, une seule question à la fois. Claude les lit au début de chaque conversation.", source: "Chez Anne" }
     ] },
-  { type: "astuces", titre: "Les astuces des pros", textes: [], astuces: [
-    "Dictez votre demande à voix haute : on donne naturellement plus de détails en parlant.",
-    "Donnez à Claude un rôle : « Tu es un professeur de photo patient. »",
-    "Pour les demandes répétées, gardez votre bonne phrase dans une note.",
+  { type: "astuces", titre: "Astuces", textes: [], astuces: [
+    "Dictez la demande : à l'oral, on donne plus de détails.",
+    "Donnez un rôle : « Tu es un professeur de photo patient. »",
+    "Gardez vos bonnes phrases dans une note.",
     "Demandez « reformule ma demande » pour vérifier qu'il a compris."
   ] },
-  { type: "limites", titre: "Ce qu'il faut savoir", textes: [
-    "Même une demande parfaite peut donner une erreur. Relisez toujours ce qui compte.",
-    "Une conversation très longue peut lui faire oublier des détails du début. Pour un nouveau sujet, ouvrez une nouvelle conversation."
+  { type: "limites", titre: "Limites", textes: [
+    "Même une demande parfaite peut donner une erreur. Relisez.",
+    "Conversation très longue : Claude oublie des détails du début. Nouveau sujet, nouvelle conversation."
   ] },
-  { type: "exercice", titre: "À vous de jouer", textes: ["Prenez une demande que vous faites souvent."], phrase: "Je voudrais [votre demande]. Avant de commencer, pose-moi les questions qui te manquent pour faire un résultat parfait." }
+  { type: "exercice", titre: "À vous", textes: ["Une demande que vous faites souvent."], phrase: "Je voudrais [votre demande]. Avant de commencer, pose-moi les questions qui te manquent pour faire un résultat parfait." }
 ];
 
 window.COURS["demultiplier"] = [
-  { type: "marche", titre: "Comment ça marche", textes: [
-    "Créer prend du temps. Une fois qu'un gros contenu existe (une vidéo, un cours, une interview), Claude peut le décliner en plusieurs formats.",
-    "Vous lui donnez le texte, la transcription d'une vidéo ou un document. Il en tire des posts Instagram, une newsletter, un article de blog, des citations, un carrousel, des sous-titres.",
-    "Chaque format a ses règles : une légende courte avec une accroche, une newsletter plus personnelle, un article avec des intertitres. Claude adapte le même message à chaque endroit.",
-    "Si vous lui donnez votre style, tous ces textes vous ressembleront."
+  { type: "marche", titre: "Ce que ça fait", textes: [
+    "Claude décline un gros contenu (vidéo, cours, interview) en plusieurs formats.",
+    "Vous donnez le texte ou la transcription. Il en tire posts Instagram, newsletter, article de blog, citations, carrousel, sous-titres.",
+    "Il adapte à chaque format : légende courte avec accroche, newsletter plus personnelle, article avec intertitres.",
+    "Avec votre style en exemple, les textes vous ressemblent."
   ] },
-  { type: "conversation", titre: "Un exemple pas à pas", textes: ["Anne a filmé un cours sur la lumière pour l'École de Malet."],
+  { type: "conversation", titre: "Exemple", textes: ["Un cours vidéo de l'École de Malet."],
     echanges: [
       { qui: "vous", texte: "Voici la transcription de mon cours vidéo de 20 minutes sur la lumière de fenêtre. Fais-en cinq posts Instagram, une newsletter et un article de blog." },
-      { qui: "claude", texte: "Voici les cinq posts, chacun sur une idée : la direction de la lumière, le rideau comme diffuseur, le réflecteur maison, l'heure idéale, l'erreur la plus courante." },
+      { qui: "claude", texte: "Cinq posts : la direction de la lumière, le rideau comme diffuseur, le réflecteur maison, l'heure idéale, l'erreur la plus courante." },
       { qui: "vous", texte: "Le post sur le réflecteur, transforme-le en carrousel de six images." },
-      { qui: "claude", texte: "Image 1 : « Un réflecteur à 2 euros ». Image 2 : le problème, un visage à moitié dans l'ombre. Images 3 à 5 : la feuille blanche, où la placer, l'avant-après. Image 6 : « Essayez et montrez-moi »." },
+      { qui: "claude", texte: "Image 1 : « Un réflecteur à 2 euros ». Image 2 : visage à moitié dans l'ombre. Images 3 à 5 : la feuille blanche, où la placer, l'avant-après. Image 6 : « Essayez et montrez-moi »." },
       { qui: "vous", texte: "Et cinq citations courtes pour les stories." },
-      { qui: "claude", texte: "Voici cinq phrases tirées de votre cours, à peine raccourcies, pour qu'on reconnaisse votre voix." }
+      { qui: "claude", texte: "Cinq phrases tirées de votre cours, à peine raccourcies." }
     ] },
-  { type: "etapes", titre: "Comment faire", textes: ["Un seul gros travail, beaucoup de petits contenus."],
+  { type: "etapes", titre: "Comment faire", textes: [],
     etapes: [
-      { titre: "Choisir le contenu de départ", texte: "Une vidéo, un cours, une interview, un long texte." },
-      { titre: "Obtenir le texte", texte: "Pour une vidéo, DaVinci Resolve peut créer une transcription ; sinon, Claude peut en faire une si vous lui donnez le fichier sur l'ordinateur." },
+      { titre: "Choisir le contenu", texte: "Vidéo, cours, interview, long texte." },
+      { titre: "Obtenir le texte", texte: "Vidéo : transcription dans DaVinci Resolve, ou par Claude à partir du fichier sur l'ordinateur." },
       { titre: "Donner le texte à Claude", texte: "Collez-le ou joignez le fichier." },
-      { titre: "Lister les formats voulus", texte: "Par exemple : cinq posts, une newsletter, un article." },
-      { titre: "Ajouter votre style", texte: "Rappelez vos règles : titres en majuscules, humour, longueur." },
-      { titre: "Faire les visuels", texte: "Demandez à Claude de préparer les textes des carrousels, puis de les mettre en forme dans Canva." },
-      { titre: "Programmer", texte: "Les posts validés peuvent être programmés dans Buffer." }
+      { titre: "Lister les formats", texte: "Par exemple : cinq posts, une newsletter, un article." },
+      { titre: "Ajouter votre style", texte: "Titres en majuscules, humour, longueur." },
+      { titre: "Faire les visuels", texte: "Claude prépare les textes des carrousels et les met en forme dans Canva." },
+      { titre: "Programmer", texte: "Les posts validés se programment dans Buffer." }
     ] },
-  { type: "reels", titre: "Ils l'ont fait", textes: ["Des entreprises de contenu utilisent Claude ainsi."],
+  { type: "reels", titre: "Ils l'ont fait", textes: [],
     exemples: [
-      { qui: "Copy.ai", quoi: "Cet outil de rédaction pour les équipes marketing utilise Claude. Selon l'étude de cas, ses clients ont multiplié par quatre leur production de contenus et réduit de 75 % leurs coûts de création.", source: "claude.com" },
-      { qui: "Anne", quoi: "Anne transforme déjà les témoignages reçus sur Tally en visuels Canva, puis en posts programmés sur Buffer pour Tabous Cathos.", source: "Chez Anne" }
+      { qui: "Copy.ai", quoi: "Outil de rédaction marketing qui utilise Claude. Selon l'étude de cas, ses clients ont multiplié par quatre leur production de contenus et réduit de 75 % leurs coûts de création.", source: "claude.com" },
+      { qui: "Anne", quoi: "Témoignages Tally transformés en visuels Canva, puis programmés sur Buffer pour Tabous Cathos.", source: "Chez Anne" }
     ] },
-  { type: "astuces", titre: "Les astuces des pros", textes: [], astuces: [
+  { type: "astuces", titre: "Astuces", textes: [], astuces: [
     "Demandez un calendrier : un contenu par jour pendant deux semaines.",
-    "Gardez les citations mot pour mot : elles sonnent plus vrai.",
-    "Demandez une accroche différente pour chaque réseau.",
-    "Un bon cours peut aussi devenir un quiz pour vos élèves."
+    "Gardez les citations mot pour mot.",
+    "Une accroche différente par réseau.",
+    "Un cours peut aussi devenir un quiz."
   ] },
-  { type: "limites", titre: "Ce qu'il faut savoir", textes: [
-    "Les textes produits en série peuvent se ressembler. Relisez et variez.",
-    "Ne publiez rien sans relire : un raccourci peut changer le sens d'une phrase.",
-    "Pour des témoignages, gardez les mots exacts des personnes."
+  { type: "limites", titre: "Limites", textes: [
+    "Les textes en série se ressemblent. Variez.",
+    "Relisez avant de publier : un raccourci peut changer le sens.",
+    "Témoignages : gardez les mots exacts des personnes."
   ] },
-  { type: "exercice", titre: "À vous de jouer", textes: ["Prenez un texte que vous avez déjà écrit, même court."], phrase: "Voici un de mes textes. Transforme-le en trois posts Instagram, une newsletter courte et cinq citations pour les stories, dans mon style." }
+  { type: "exercice", titre: "À vous", textes: ["Un texte déjà écrit, même court."], phrase: "Voici un de mes textes. Transforme-le en trois posts Instagram, une newsletter courte et cinq citations pour les stories, dans mon style." }
 ];
 
 window.COURS["eleves"] = [
-  { type: "marche", titre: "Comment ça marche", textes: [
-    "Vous avez déjà le savoir : vos cours, vos supports, vos explications. Claude s'en sert pour fabriquer tout ce qui aide les élèves à retenir.",
-    "Il peut créer des quiz à choix multiples avec les corrections, des exercices pratiques (« photographiez un objet avec une seule source de lumière »), des fiches de révision et des cas concrets.",
-    "Il peut aussi aider à corriger : vous lui donnez la consigne et le travail d'un élève, il propose un commentaire bienveillant et précis, que vous relisez.",
-    "Il peut même créer un quiz interactif à ouvrir dans le navigateur, où l'élève clique sur ses réponses."
+  { type: "marche", titre: "Ce que ça fait", textes: [
+    "À partir de vos cours, Claude crée : quiz à choix multiples avec corrections, exercices pratiques, fiches de révision, cas concrets.",
+    "Il propose des commentaires de correction : vous donnez la consigne et le travail de l'élève, vous relisez son retour.",
+    "Il crée aussi des quiz interactifs à ouvrir dans le navigateur."
   ] },
-  { type: "conversation", titre: "Un exemple pas à pas", textes: ["Anne prépare un module de l'École de Malet."],
+  { type: "conversation", titre: "Exemple", textes: ["Un module de l'École de Malet."],
     echanges: [
       { qui: "vous", texte: "Voici mon cours sur l'exposition (ouverture, vitesse, ISO). Crée un quiz de 10 questions pour des débutants, avec la bonne réponse et une explication." },
-      { qui: "claude", texte: "Voici le quiz. Question 1 : vous photographiez un enfant qui court et la photo est floue. Que changez-vous en premier ? A : l'ISO, B : la vitesse, C : l'ouverture. Réponse : B, car…" },
+      { qui: "claude", texte: "Question 1 : vous photographiez un enfant qui court et la photo est floue. Que changez-vous en premier ? A : l'ISO, B : la vitesse, C : l'ouverture. Réponse : B, car…" },
       { qui: "vous", texte: "Ajoute trois exercices pratiques à faire chez soi." },
-      { qui: "claude", texte: "Un : photographier un verre d'eau versé à trois vitesses différentes. Deux : un portrait à f/2 puis à f/8. Trois : la même pièce à 100, 800 et 3200 ISO." },
+      { qui: "claude", texte: "Un : un verre d'eau versé, à trois vitesses. Deux : un portrait à f/2 puis à f/8. Trois : la même pièce à 100, 800 et 3200 ISO." },
       { qui: "vous", texte: "Une élève m'envoie son portrait à f/8 avec ce commentaire. Propose un retour." },
-      { qui: "claude", texte: "Proposition : « Bravo pour la netteté du visage. Comparez avec votre photo à f/2 : le fond est-il plus doux ? Essayez aussi de vous rapprocher. » À ajuster avec votre propre regard sur la photo." }
+      { qui: "claude", texte: "« Bravo pour la netteté du visage. Comparez avec votre photo à f/2 : le fond est-il plus doux ? Essayez aussi de vous rapprocher. »" }
     ] },
-  { type: "etapes", titre: "Comment faire", textes: ["Pour un cours existant."],
+  { type: "etapes", titre: "Comment faire", textes: [],
     etapes: [
-      { titre: "Donner le cours", texte: "Joignez votre support (Word, PDF, texte) ou collez-le." },
-      { titre: "Dire le niveau", texte: "Débutant, intermédiaire, avancé : les questions changent." },
-      { titre: "Demander le quiz", texte: "Précisez le nombre de questions et demandez les corrections expliquées." },
-      { titre: "Ajouter des exercices", texte: "Demandez des exercices pratiques, faisables avec le matériel des élèves." },
-      { titre: "Faire une fiche", texte: "Demandez une fiche de révision d'une page." },
-      { titre: "Relire", texte: "Vérifiez chaque bonne réponse : c'est votre nom qui est sur le cours." }
+      { titre: "Donner le cours", texte: "Joignez le support (Word, PDF, texte) ou collez-le." },
+      { titre: "Dire le niveau", texte: "Débutant, intermédiaire, avancé." },
+      { titre: "Demander le quiz", texte: "Nombre de questions et corrections expliquées." },
+      { titre: "Ajouter des exercices", texte: "Faisables avec le matériel des élèves." },
+      { titre: "Faire une fiche", texte: "Une fiche de révision d'une page." },
+      { titre: "Relire", texte: "Vérifiez chaque bonne réponse." }
     ] },
-  { type: "reels", titre: "Ils l'ont fait", textes: ["Des outils pour enseignants fonctionnent avec Claude."],
+  { type: "reels", titre: "Ils l'ont fait", textes: [],
     exemples: [
-      { qui: "MagicSchool", quoi: "Cet assistant pour enseignants, qui utilise Claude, fabrique des programmes de cours, des quiz et des commentaires de bulletins. Il est utilisé par des milliers d'écoles.", source: "claude.com" },
-      { qui: "Dolly", quoi: "Cet outil pour professeurs utilise Claude pour corriger les quiz et donner un retour détaillé à chaque élève. Selon l'étude de cas, une correction qui prenait une heure et demie pour une classe se fait presque immédiatement.", source: "claude.com" }
+      { qui: "MagicSchool", quoi: "Assistant pour enseignants qui utilise Claude : programmes de cours, quiz, commentaires de bulletins. Utilisé par des milliers d'écoles.", source: "claude.com" },
+      { qui: "Dolly", quoi: "Outil pour professeurs qui utilise Claude pour corriger les quiz et faire un retour à chaque élève. Selon l'étude de cas, une correction d'une heure et demie pour une classe se fait presque immédiatement.", source: "claude.com" }
     ] },
-  { type: "astuces", titre: "Les astuces des pros", textes: [], astuces: [
-    "Demandez des mauvaises réponses crédibles : un quiz trop facile n'apprend rien.",
-    "Demandez des questions sous forme de situations réelles de prise de vue.",
-    "Faites une version courte du quiz pour le début du cours, et une longue pour la fin.",
-    "Pour corriger, donnez à Claude votre grille de critères."
+  { type: "astuces", titre: "Astuces", textes: [], astuces: [
+    "Demandez des mauvaises réponses crédibles.",
+    "Demandez des questions sous forme de situations de prise de vue.",
+    "Un quiz court en début de cours, un long à la fin.",
+    "Pour corriger, donnez votre grille de critères."
   ] },
-  { type: "limites", titre: "Ce qu'il faut savoir", textes: [
-    "Claude peut se tromper sur un détail technique. Relisez toujours les réponses.",
-    "Pour corriger une photo, il voit l'image mais ne remplace pas votre œil de photographe.",
-    "Votre manuel de formation est payant : ne le publiez pas en ligne en même temps que les quiz."
+  { type: "limites", titre: "Limites", textes: [
+    "Claude peut se tromper sur un détail technique.",
+    "Il voit les photos mais ne remplace pas votre œil de photographe.",
+    "Le manuel de formation est payant : ne le publiez pas avec les quiz."
   ] },
-  { type: "exercice", titre: "À vous de jouer", textes: ["Joignez un de vos cours avant d'envoyer la phrase."], phrase: "Voici un de mes cours. Crée un quiz de 10 questions pour débutants, avec les bonnes réponses expliquées, et trois exercices pratiques." }
+  { type: "exercice", titre: "À vous", textes: ["Joignez un de vos cours."], phrase: "Voici un de mes cours. Crée un quiz de 10 questions pour débutants, avec les bonnes réponses expliquées, et trois exercices pratiques." }
 ];
 
 window.COURS["apprendre"] = [
-  { type: "marche", titre: "Comment ça marche", textes: [
-    "Claude peut vous expliquer presque n'importe quel sujet : le droit à l'image, la TVA, le marketing, un logiciel. Il commence simple et va plus loin si vous le demandez.",
-    "Le secret : lui dire votre niveau et ce que vous savez déjà. Il part de là, avec des exemples tirés de votre métier.",
-    "Il peut aussi vous interroger pour vérifier que vous avez compris. C'est ce qui fait la différence entre lire et apprendre.",
-    "Il peut faire des schémas, des tableaux ou des petites pages illustrées pour rendre un sujet plus clair."
+  { type: "marche", titre: "Ce que ça fait", textes: [
+    "Claude explique un sujet (droit à l'image, TVA, marketing, logiciel) du plus simple au plus poussé.",
+    "Donnez votre niveau et ce que vous savez. Il part de là, avec des exemples de votre métier.",
+    "Il vous interroge pour vérifier que vous avez compris.",
+    "Il fait des schémas, tableaux et pages illustrées."
   ] },
-  { type: "conversation", titre: "Un exemple pas à pas", textes: ["Anne veut comprendre le droit à l'image."],
+  { type: "conversation", titre: "Exemple", textes: ["Le droit à l'image."],
     echanges: [
       { qui: "vous", texte: "Explique-moi le droit à l'image en France, comme à une photographe qui n'a jamais fait de droit. Avec des exemples de mon métier." },
-      { qui: "claude", texte: "Le principe : toute personne peut s'opposer à la diffusion de son image si elle est reconnaissable. Exemple : un portrait de cliente sur votre site, il faut son accord écrit. Un passant flou au loin dans un paysage, en général non." },
+      { qui: "claude", texte: "Toute personne reconnaissable peut s'opposer à la diffusion de son image. Portrait de cliente sur votre site : accord écrit. Passant flou au loin dans un paysage : en général non." },
       { qui: "vous", texte: "Et pour les invités d'un mariage ?" },
-      { qui: "claude", texte: "Pour livrer les photos aux mariés, pas de problème. Pour les publier sur votre Instagram, c'est différent : un invité reconnaissable peut demander le retrait. Beaucoup de photographes prévoient une clause dans le contrat et demandent l'accord des personnes bien visibles." },
+      { qui: "claude", texte: "Livrer les photos aux mariés : pas de problème. Publier sur Instagram : un invité reconnaissable peut demander le retrait. Beaucoup de photographes prévoient une clause au contrat et demandent l'accord des personnes bien visibles." },
       { qui: "vous", texte: "Pose-moi trois questions pour voir si j'ai compris." },
-      { qui: "claude", texte: "Question 1 : vous voulez mettre un portrait d'enfant sur votre site. De qui avez-vous besoin de l'accord ?" }
+      { qui: "claude", texte: "Question 1 : vous voulez mettre un portrait d'enfant sur votre site. De qui faut-il l'accord ?" }
     ] },
-  { type: "etapes", titre: "Comment faire", textes: ["Pour apprendre un sujet en quelques séances."],
+  { type: "etapes", titre: "Comment faire", textes: [],
     etapes: [
       { titre: "Dire le sujet et votre niveau", texte: "Par exemple : « Je débute complètement. »" },
-      { titre: "Demander des exemples de votre métier", texte: "Les exemples concrets se retiennent mieux." },
-      { titre: "Avancer pas à pas", texte: "Demandez une seule partie à la fois, puis « suite »." },
-      { titre: "Poser vos questions", texte: "Aucune question n'est bête : demandez de réexpliquer autrement." },
-      { titre: "Se faire interroger", texte: "Demandez : « Pose-moi des questions pour vérifier. »" },
-      { titre: "Garder une fiche", texte: "Demandez un résumé à garder dans vos notes Obsidian." }
+      { titre: "Demander des exemples de votre métier", texte: "Ils se retiennent mieux." },
+      { titre: "Avancer pas à pas", texte: "Une partie à la fois, puis « suite »." },
+      { titre: "Poser vos questions", texte: "Demandez de réexpliquer autrement." },
+      { titre: "Se faire interroger", texte: "« Pose-moi des questions pour vérifier. »" },
+      { titre: "Garder une fiche", texte: "Un résumé à ranger dans Obsidian." }
     ] },
-  { type: "reels", titre: "Ils l'ont fait", textes: ["Des universités l'ont adopté."],
+  { type: "reels", titre: "Ils l'ont fait", textes: [],
     exemples: [
-      { qui: "Northeastern University, London School of Economics, Champlain College", quoi: "En avril 2025, Anthropic a lancé Claude pour l'éducation avec un mode d'apprentissage : au lieu de donner directement la réponse, Claude pose des questions pour faire réfléchir l'étudiant. Ces universités l'ont proposé à leurs étudiants.", source: "anthropic.com" }
+      { qui: "Northeastern University, London School of Economics, Champlain College", quoi: "En avril 2025, Anthropic a lancé Claude pour l'éducation avec un mode d'apprentissage : Claude pose des questions au lieu de donner la réponse. Ces universités l'ont proposé à leurs étudiants.", source: "anthropic.com" }
     ] },
-  { type: "astuces", titre: "Les astuces des pros", textes: [], astuces: [
-    "Demandez « explique-le comme à une enfant de dix ans », puis « maintenant comme à une pro ».",
-    "Demandez un schéma ou une page illustrée pour les sujets compliqués.",
-    "Demandez les trois erreurs les plus fréquentes sur ce sujet.",
-    "Pour les lois, demandez les sources officielles, comme le site Légifrance."
+  { type: "astuces", titre: "Astuces", textes: [], astuces: [
+    "« Explique-le comme à une enfant de dix ans », puis « comme à une pro ».",
+    "Demandez un schéma pour les sujets compliqués.",
+    "Demandez les trois erreurs les plus fréquentes.",
+    "Pour les lois, demandez les sources officielles, comme Légifrance."
   ] },
-  { type: "limites", titre: "Ce qu'il faut savoir", textes: [
-    "Claude peut se tromper ou ne pas connaître une loi récente. Pour un sujet juridique ou fiscal, vérifiez sur un site officiel ou auprès d'un professionnel.",
-    "Il explique, mais il ne remplace pas un avocat, un comptable ou un médecin pour un cas précis."
+  { type: "limites", titre: "Limites", textes: [
+    "Claude peut se tromper ou ignorer une loi récente. Vérifiez sur un site officiel.",
+    "Il ne remplace pas un avocat, un comptable ou un médecin pour un cas précis."
   ] },
-  { type: "exercice", titre: "À vous de jouer", textes: ["Choisissez un sujet qui vous fait peur."], phrase: "Explique-moi [le sujet] comme à une débutante, avec des exemples de photographe, une partie à la fois. Puis pose-moi trois questions pour vérifier." }
+  { type: "exercice", titre: "À vous", textes: ["Un sujet qui vous fait peur."], phrase: "Explique-moi [le sujet] comme à une débutante, avec des exemples de photographe, une partie à la fois. Puis pose-moi trois questions pour vérifier." }
 ];
 
 window.COURS["administratif"] = [
-  { type: "marche", titre: "Comment ça marche", textes: [
-    "Un courrier des impôts, de l'URSSAF ou d'une assurance est souvent écrit dans une langue compliquée. Claude le traduit en mots simples.",
-    "Vous prenez le courrier en photo ou vous joignez le PDF. Claude explique : qui écrit, ce qui est demandé, avant quelle date, et ce qui arrive si on ne répond pas.",
-    "Il peut ensuite préparer la réponse : un courrier, un mail, une réclamation, une demande de délai. Vous relisez, vous complétez, vous envoyez.",
-    "Il peut aussi faire une liste des papiers à rassembler."
+  { type: "marche", titre: "Ce que ça fait", textes: [
+    "Claude traduit en mots simples un courrier des impôts, de l'URSSAF ou d'une assurance.",
+    "Photo ou PDF du courrier. Il dit : qui écrit, ce qui est demandé, la date limite, ce qui arrive sans réponse.",
+    "Il prépare la réponse : courrier, mail, réclamation, demande de délai.",
+    "Il liste les papiers à rassembler."
   ] },
-  { type: "conversation", titre: "Un exemple pas à pas", textes: ["Anne reçoit un courrier qu'elle ne comprend pas."],
+  { type: "conversation", titre: "Exemple", textes: ["Un courrier de l'URSSAF."],
     echanges: [
       { qui: "vous", texte: "Voici la photo d'un courrier de l'URSSAF. Je ne comprends rien. Explique-moi simplement." },
-      { qui: "claude", texte: "C'est un avis de régularisation : vos cotisations ont été recalculées avec votre revenu réel. On vous demande un complément. La date limite de paiement est indiquée en haut à droite." },
+      { qui: "claude", texte: "Avis de régularisation : vos cotisations ont été recalculées avec votre revenu réel. Un complément est demandé. Date limite en haut à droite." },
       { qui: "vous", texte: "Je ne peux pas tout payer d'un coup. Que faire ?" },
-      { qui: "claude", texte: "Vous pouvez demander un échéancier, c'est-à-dire un paiement en plusieurs fois. Cela se fait en général depuis votre espace en ligne, par la messagerie. Il vaut mieux le demander avant la date limite." },
+      { qui: "claude", texte: "Demandez un échéancier (paiement en plusieurs fois), en général par la messagerie de votre espace en ligne, avant la date limite." },
       { qui: "vous", texte: "Écris-moi le message." },
-      { qui: "claude", texte: "Voici un message court et poli qui cite la référence du courrier, explique votre situation et propose un paiement en trois fois. Complétez les montants avant de l'envoyer." }
+      { qui: "claude", texte: "Message court : référence du courrier, votre situation, proposition de paiement en trois fois. Complétez les montants avant d'envoyer." }
     ] },
-  { type: "etapes", titre: "Comment faire", textes: ["Pour tout courrier officiel."],
+  { type: "etapes", titre: "Comment faire", textes: [],
     etapes: [
-      { titre: "Photographier le courrier", texte: "Sur le téléphone, joignez la photo dans la conversation. Prenez toutes les pages, bien à plat." },
+      { titre: "Photographier le courrier", texte: "Toutes les pages, bien à plat. Joignez les photos à la conversation." },
       { titre: "Demander l'explication", texte: "« Explique-moi ce courrier simplement : qui, quoi, quelle date limite. »" },
       { titre: "Demander les options", texte: "« Quelles sont mes possibilités ? »" },
-      { titre: "Préparer la réponse", texte: "Demandez un courrier ou un message, avec la référence du dossier." },
-      { titre: "Vérifier", texte: "Relisez les montants, les dates et les références avant d'envoyer." },
-      { titre: "Noter la date", texte: "Demandez à Claude d'ajouter la date limite dans votre Google Agenda." }
+      { titre: "Préparer la réponse", texte: "Courrier ou message, avec la référence du dossier." },
+      { titre: "Vérifier", texte: "Montants, dates et références avant d'envoyer." },
+      { titre: "Noter la date", texte: "Demandez à Claude de l'ajouter dans Google Agenda." }
     ] },
-  { type: "reels", titre: "Chez Anne", textes: ["Un usage proche de ce qu'Anne fait déjà."],
+  { type: "reels", titre: "Chez Anne", textes: [],
     exemples: [
-      { qui: "Anne", quoi: "Claude trie chaque jour les mails d'Anne. Les courriers administratifs repérés dans ce tri peuvent ensuite être expliqués et préparés de la même façon.", source: "Chez Anne" }
+      { qui: "Anne", quoi: "Claude trie chaque jour les mails d'Anne. Les courriers administratifs repérés peuvent être expliqués et préparés de la même façon.", source: "Chez Anne" }
     ] },
-  { type: "astuces", titre: "Les astuces des pros", textes: [], astuces: [
-    "Cachez votre numéro de sécurité sociale ou fiscal sur la photo si ce n'est pas utile.",
-    "Demandez toujours « quelle est la date limite ? ».",
-    "Demandez un ton poli et factuel : c'est le plus efficace avec l'administration.",
+  { type: "astuces", titre: "Astuces", textes: [], astuces: [
+    "Cachez le numéro de sécurité sociale ou fiscal s'il n'est pas utile.",
+    "Demandez toujours la date limite.",
+    "Demandez un ton poli et factuel.",
     "Gardez une copie de chaque réponse envoyée."
   ] },
-  { type: "limites", titre: "Ce qu'il faut savoir", textes: [
-    "Claude peut mal lire un chiffre sur une photo floue. Vérifiez les montants.",
-    "Les règles changent souvent. Pour une somme importante ou un litige, demandez confirmation à votre comptable ou à l'organisme.",
+  { type: "limites", titre: "Limites", textes: [
+    "Photo floue : un chiffre peut être mal lu. Vérifiez les montants.",
+    "Somme importante ou litige : confirmez avec le comptable ou l'organisme.",
     "Claude n'envoie rien sans votre accord."
   ] },
-  { type: "exercice", titre: "À vous de jouer", textes: ["Prenez le dernier courrier officiel reçu, même sans souci."], phrase: "Voici un courrier que j'ai reçu. Explique-le simplement : qui l'envoie, ce qui est demandé, la date limite, et ce que je dois faire." }
+  { type: "exercice", titre: "À vous", textes: ["Le dernier courrier officiel reçu."], phrase: "Voici un courrier que j'ai reçu. Explique-le simplement : qui l'envoie, ce qui est demandé, la date limite, et ce que je dois faire." }
 ];
 
 window.COURS["avis"] = [
-  { type: "marche", titre: "Comment ça marche", textes: [
-    "Lire cent avis un par un, c'est long, et on retient surtout le plus gentil ou le plus méchant. Claude peut tout lire d'un coup et faire ressortir ce qui revient souvent.",
-    "Vous lui donnez vos avis Google, les mails de vos clients, ou les réponses à un questionnaire Tally. Il classe : ce qui plaît, ce qui déçoit, les demandes répétées.",
-    "Il peut compter combien de personnes parlent de chaque sujet, et citer des phrases exactes comme preuve.",
-    "Ensuite, il aide à agir : modifier une offre, répondre aux avis, écrire une page de questions fréquentes."
+  { type: "marche", titre: "Ce que ça fait", textes: [
+    "Claude lit tous les avis d'un coup et fait ressortir ce qui revient.",
+    "Sources : avis Google, mails de clients, réponses Tally.",
+    "Il classe : ce qui plaît, ce qui déçoit, les demandes répétées. Il compte les mentions et cite les phrases exactes.",
+    "Il propose des actions : modifier une offre, répondre aux avis, écrire une page de questions fréquentes."
   ] },
-  { type: "conversation", titre: "Un exemple pas à pas", textes: ["Anne a envoyé un questionnaire de satisfaction aux élèves de l'École de Malet."],
+  { type: "conversation", titre: "Exemple", textes: ["Questionnaire de satisfaction de l'École de Malet."],
     echanges: [
       { qui: "vous", texte: "Voici les réponses à mon questionnaire Tally. Qu'est-ce qui plaît et qu'est-ce qui déçoit ?" },
-      { qui: "claude", texte: "Ce qui plaît le plus : les exercices pratiques et votre disponibilité. Ce qui déçoit : le manque de supports écrits à garder, cité plusieurs fois." },
+      { qui: "claude", texte: "Plaît : les exercices pratiques, votre disponibilité. Déçoit : pas assez de supports écrits à garder, cité plusieurs fois." },
       { qui: "vous", texte: "Donne-moi les phrases exactes sur les supports." },
-      { qui: "claude", texte: "Voici les citations exactes des élèves concernés, avec la date de leur réponse." },
+      { qui: "claude", texte: "Les citations exactes des élèves concernés, avec la date de leur réponse." },
       { qui: "vous", texte: "Que me proposes-tu ?" },
-      { qui: "claude", texte: "Une fiche résumé à la fin de chaque module. C'est peu de travail : je peux les préparer à partir de vos cours, et vous les relisez." }
+      { qui: "claude", texte: "Une fiche résumé à la fin de chaque module. Je les prépare à partir de vos cours, vous relisez." }
     ] },
-  { type: "etapes", titre: "Comment faire", textes: ["Les chiffres et citations viennent toujours de vos vraies réponses."],
+  { type: "etapes", titre: "Comment faire", textes: [],
     etapes: [
-      { titre: "Rassembler les avis", texte: "Copiez vos avis, exportez les réponses Tally ou demandez à Claude de les récupérer avec l'outil Tally relié." },
+      { titre: "Rassembler les avis", texte: "Copiez-les, exportez les réponses Tally, ou demandez à Claude de les récupérer avec l'outil Tally relié." },
       { titre: "Les donner à Claude", texte: "Collez le texte ou joignez le fichier." },
-      { titre: "Demander les grandes tendances", texte: "« Qu'est-ce qui plaît, déçoit, revient le plus ? »" },
-      { titre: "Demander des preuves", texte: "« Cite les phrases exactes. » Ainsi vous vérifiez." },
-      { titre: "Passer à l'action", texte: "Demandez trois améliorations simples." },
-      { titre: "Répondre", texte: "Demandez des brouillons de réponse aux avis, à relire avant de publier." }
+      { titre: "Demander les tendances", texte: "« Qu'est-ce qui plaît, déçoit, revient le plus ? »" },
+      { titre: "Demander des preuves", texte: "« Cite les phrases exactes. »" },
+      { titre: "Passer à l'action", texte: "Trois améliorations simples." },
+      { titre: "Répondre", texte: "Brouillons de réponse aux avis, à relire avant de publier." }
     ] },
-  { type: "reels", titre: "Ils l'ont fait", textes: ["Une entreprise qui analyse des avis avec Claude."],
+  { type: "reels", titre: "Ils l'ont fait", textes: [],
     exemples: [
-      { qui: "Local Falcon", quoi: "Cette entreprise aide les commerces à mieux apparaître sur Google. Elle utilise Claude pour analyser les avis clients en masse. Selon l'étude de cas, ses clients gagnent plus de 20 heures par mois sur ce travail.", source: "anthropic.com" }
+      { qui: "Local Falcon", quoi: "Entreprise qui aide les commerces à mieux apparaître sur Google. Elle analyse les avis clients en masse avec Claude. Selon l'étude de cas, ses clients gagnent plus de 20 heures par mois.", source: "anthropic.com" }
     ] },
-  { type: "astuces", titre: "Les astuces des pros", textes: [], astuces: [
-    "Demandez aussi ce que personne ne dit mais qu'on aurait pu attendre.",
-    "Comparez les avis de cette année avec ceux de l'an dernier.",
+  { type: "astuces", titre: "Astuces", textes: [], astuces: [
+    "Demandez ce que personne ne dit mais qu'on aurait pu attendre.",
+    "Comparez avec les avis de l'an dernier.",
     "Demandez un tableau : sujet, nombre de mentions, exemple.",
-    "Remerciez les avis positifs avec une réponse personnalisée, pas un modèle."
+    "Répondez aux avis positifs de façon personnalisée."
   ] },
-  { type: "limites", titre: "Ce qu'il faut savoir", textes: [
-    "Avec peu d'avis, les tendances ne veulent pas dire grand-chose.",
+  { type: "limites", titre: "Limites", textes: [
+    "Peu d'avis : tendances peu fiables.",
     "Claude peut mal comprendre l'ironie. Vérifiez avec les citations.",
-    "Les avis contiennent des données personnelles : ne les publiez pas sans accord."
+    "Les avis contiennent des données personnelles : pas de publication sans accord."
   ] },
-  { type: "exercice", titre: "À vous de jouer", textes: ["Copiez vos dix derniers avis Google ou messages de clients."], phrase: "Voici des avis de mes clients. Dis-moi ce qui plaît, ce qui déçoit et ce qui revient le plus, avec les phrases exactes." }
+  { type: "exercice", titre: "À vous", textes: ["Copiez vos dix derniers avis ou messages de clients."], phrase: "Voici des avis de mes clients. Dis-moi ce qui plaît, ce qui déçoit et ce qui revient le plus, avec les phrases exactes." }
 ];
 
 window.COURS["petitsoutils"] = [
-  { type: "marche", titre: "Comment ça marche", textes: [
-    "Certaines tâches sont longues et répétitives : renommer 300 photos, les réduire pour le web, créer les mêmes dossiers pour chaque client. Claude peut écrire un petit programme qui le fait en un clic.",
-    "Vous n'avez pas besoin de savoir programmer. Vous décrivez ce que vous voulez en français. Avec Claude Code dans l'appli de bureau, Claude peut même créer le programme sur votre ordinateur et le lancer.",
-    "Un programme, c'est simplement une liste d'instructions que l'ordinateur suit. Une fois créé, il resservira chaque fois.",
-    "On peut aller plus loin : de vraies applis pour le téléphone."
+  { type: "marche", titre: "Ce que ça fait", textes: [
+    "Claude écrit un petit programme pour les tâches répétitives : renommer 300 photos, les réduire pour le web, créer les mêmes dossiers pour chaque client.",
+    "Vous décrivez le résultat en français. Pas besoin de savoir programmer.",
+    "Avec Claude Code dans l'appli de bureau, Claude crée le programme sur l'ordinateur et le lance.",
+    "Le programme se garde et se relance.",
+    "Claude peut aussi créer des applis pour le téléphone."
   ] },
-  { type: "conversation", titre: "Un exemple pas à pas", textes: ["Anne rentre d'un mariage avec 800 photos."],
+  { type: "conversation", titre: "Exemple", textes: ["800 photos de mariage à renommer."],
     echanges: [
       { qui: "vous", texte: "Dans le dossier Mariage Dupont, renomme toutes les photos avec la date et un numéro, par exemple 2026-10-12_001.jpg." },
-      { qui: "claude", texte: "Je vois 812 photos. Je lis la date de prise de vue dans chaque photo. Avant de renommer, voici les cinq premiers noms. Je continue ?" },
+      { qui: "claude", texte: "812 photos. Je lis la date de prise de vue de chacune. Voici les cinq premiers noms. Je continue ?" },
       { qui: "vous", texte: "Oui. Et fais aussi une copie de chaque photo en petit pour le web." },
-      { qui: "claude", texte: "C'est fait : les originaux sont renommés, et un dossier « web » contient les copies réduites à 2 000 pixels de large." },
+      { qui: "claude", texte: "Fait : originaux renommés, dossier « web » avec les copies à 2 000 pixels de large." },
       { qui: "vous", texte: "Garde ce programme pour les prochains mariages." },
-      { qui: "claude", texte: "Je l'ai enregistré. La prochaine fois, dites simplement « prépare le dossier du mariage » et je le relance." }
+      { qui: "claude", texte: "Enregistré. La prochaine fois, dites « prépare le dossier du mariage »." }
     ] },
   { type: "etapes", titre: "Comment faire", textes: ["Sur l'ordinateur, avec l'appli Claude de bureau."],
     etapes: [
-      { titre: "Repérer une tâche répétitive", texte: "Pensez à ce que vous faites souvent, à la main, de la même façon." },
-      { titre: "Ouvrir Claude Code", texte: "Dans l'appli Claude de bureau, ouvrez une session de code sur le dossier concerné." },
-      { titre: "Décrire le résultat", texte: "Dites ce que vous voulez obtenir, avec un exemple." },
-      { titre: "Demander un essai", texte: "Demandez d'abord un test sur quelques fichiers seulement." },
-      { titre: "Vérifier", texte: "Regardez le résultat avant de lancer sur tout le dossier." },
-      { titre: "Garder l'outil", texte: "Demandez d'enregistrer le programme pour la prochaine fois." }
+      { titre: "Repérer une tâche répétitive", texte: "Ce que vous faites souvent, à la main, de la même façon." },
+      { titre: "Ouvrir Claude Code", texte: "Dans l'appli de bureau, ouvrez une session de code sur le dossier concerné." },
+      { titre: "Décrire le résultat", texte: "Avec un exemple." },
+      { titre: "Demander un essai", texte: "Sur quelques fichiers seulement." },
+      { titre: "Vérifier", texte: "Avant de lancer sur tout le dossier." },
+      { titre: "Garder l'outil", texte: "Demandez d'enregistrer le programme." }
     ] },
-  { type: "reels", titre: "Chez Anne", textes: ["Anne l'a déjà fait, en grand."],
+  { type: "reels", titre: "Chez Anne", textes: [],
     exemples: [
-      { qui: "Anne", quoi: "Sans savoir programmer, Anne a fait créer par Claude plusieurs applis Android : Polski pour apprendre le polonais, Santé de Sabi, École de Malet et cette appli Cours Claude.", source: "Chez Anne" }
+      { qui: "Anne", quoi: "Sans savoir programmer, Anne a fait créer par Claude plusieurs applis Android : Polski, Santé de Sabi, École de Malet et Cours Claude.", source: "Chez Anne" }
     ] },
-  { type: "astuces", titre: "Les astuces des pros", textes: [], astuces: [
-    "Travaillez toujours sur une copie la première fois.",
-    "Demandez à Claude d'expliquer en une phrase ce que fait l'outil.",
-    "Donnez un nom clair à chaque outil pour le retrouver.",
+  { type: "astuces", titre: "Astuces", textes: [], astuces: [
+    "Première fois : travaillez sur une copie.",
+    "Demandez ce que fait l'outil en une phrase.",
+    "Donnez un nom clair à chaque outil.",
     "Notez vos outils dans Obsidian avec la phrase pour les relancer."
   ] },
-  { type: "limites", titre: "Ce qu'il faut savoir", textes: [
-    "Un programme peut faire une erreur sur beaucoup de fichiers à la fois. Gardez une sauvegarde.",
+  { type: "limites", titre: "Limites", textes: [
+    "Une erreur touche beaucoup de fichiers à la fois. Gardez une sauvegarde.",
     "Claude demande votre accord avant les actions importantes : lisez avant d'accepter.",
-    "Sur le téléphone seul, Claude ne peut pas toucher aux fichiers de votre ordinateur."
+    "Depuis le téléphone seul, Claude n'a pas accès aux fichiers de l'ordinateur."
   ] },
-  { type: "exercice", titre: "À vous de jouer", textes: ["Sur l'ordinateur, dans l'appli Claude de bureau."], phrase: "Crée-moi un outil qui fabrique, pour chaque nouveau client, un dossier avec les sous-dossiers Bruts, Retouches, Web et Factures." }
+  { type: "exercice", titre: "À vous", textes: ["Sur l'ordinateur, dans l'appli Claude de bureau."], phrase: "Crée-moi un outil qui fabrique, pour chaque nouveau client, un dossier avec les sous-dossiers Bruts, Retouches, Web et Factures." }
 ];
 
 window.COURS["distance"] = [
-  { type: "marche", titre: "Comment ça marche", textes: [
-    "Certains travaux sont longs : préparer cinquante visuels, trier des centaines de fichiers, créer une appli. Vous pouvez les lancer sur l'ordinateur et partir.",
-    "Claude continue seul sur l'ordinateur, qui doit rester allumé. Depuis l'appli Claude du téléphone, vous voyez où il en est, vous répondez à ses questions ou vous donnez une nouvelle consigne.",
-    "Anthropic a ajouté une fonction de contrôle à distance pour Claude Code : la session tourne sur l'ordinateur, et on la pilote depuis le téléphone.",
-    "Plusieurs conversations peuvent travailler en même temps, chacune sur son projet."
+  { type: "marche", titre: "Ce que ça fait", textes: [
+    "Vous lancez un long travail sur l'ordinateur et vous partez : visuels, tri de fichiers, création d'appli.",
+    "Claude continue seul. L'ordinateur doit rester allumé et connecté.",
+    "Depuis l'appli Claude du téléphone : vous suivez l'avancement, répondez à ses questions, donnez de nouvelles consignes.",
+    "Pour Claude Code, la fonction de contrôle à distance (Remote Control) relie la session de l'ordinateur au téléphone.",
+    "Plusieurs conversations peuvent travailler en même temps, une par projet."
   ] },
-  { type: "conversation", titre: "Un exemple pas à pas", textes: ["Anne lance un travail avant un shooting."],
+  { type: "conversation", titre: "Exemple", textes: ["Un travail lancé avant un shooting."],
     echanges: [
       { qui: "vous", texte: "Prépare les visuels Canva des dix derniers témoignages Tally pendant que je suis en shooting. Pose-moi tes questions, je répondrai du téléphone." },
-      { qui: "claude", texte: "Je commence. J'ai trouvé dix témoignages. Je vous préviens quand il y aura quelque chose à valider." },
-      { qui: "claude", texte: "Question depuis l'ordinateur : un témoignage est très long. Je le coupe en deux visuels ou je garde une seule image avec un texte plus petit ?" },
+      { qui: "claude", texte: "Dix témoignages trouvés. Je vous préviens quand il y a quelque chose à valider." },
+      { qui: "claude", texte: "Un témoignage est très long. Deux visuels, ou une seule image avec un texte plus petit ?" },
       { qui: "vous", texte: "Coupe en deux." },
-      { qui: "claude", texte: "C'est fait. Les dix visuels sont prêts dans Canva, dans le dossier à valider. Rien n'est publié." }
+      { qui: "claude", texte: "Les dix visuels sont dans Canva, dossier à valider. Rien n'est publié." }
     ] },
-  { type: "etapes", titre: "Comment faire", textes: ["L'ordinateur doit rester allumé et connecté à internet."],
+  { type: "etapes", titre: "Comment faire", textes: [],
     etapes: [
-      { titre: "Lancer sur l'ordinateur", texte: "Ouvrez une conversation dans l'appli Claude de bureau et décrivez tout le travail." },
-      { titre: "Donner tout ce qu'il faut", texte: "Fichiers, consignes, ce qu'il peut faire seul et ce qui demande votre accord." },
-      { titre: "Activer la suite sur téléphone", texte: "Pour Claude Code, la fonction de contrôle à distance permet de retrouver la session dans l'appli du téléphone." },
-      { titre: "Laisser l'ordinateur allumé", texte: "Empêchez la mise en veille pendant le travail." },
-      { titre: "Suivre depuis le téléphone", texte: "Ouvrez l'appli Claude et retrouvez la conversation dans la liste." },
-      { titre: "Vérifier au retour", texte: "Regardez le résultat sur grand écran avant de valider." }
+      { titre: "Lancer sur l'ordinateur", texte: "Conversation dans l'appli Claude de bureau, avec tout le travail décrit." },
+      { titre: "Tout donner", texte: "Fichiers, consignes, ce qu'il peut faire seul, ce qui demande votre accord." },
+      { titre: "Activer le contrôle à distance", texte: "Pour Claude Code, la session se retrouve alors dans l'appli du téléphone." },
+      { titre: "Empêcher la veille", texte: "L'ordinateur reste allumé, sur secteur." },
+      { titre: "Suivre depuis le téléphone", texte: "Appli Claude, conversation dans la liste." },
+      { titre: "Vérifier au retour", texte: "Sur grand écran, avant de valider." }
     ] },
-  { type: "reels", titre: "Ils l'ont fait", textes: ["Une fonction officielle, et l'usage d'Anne."],
+  { type: "reels", titre: "Ils l'ont fait", textes: [],
     exemples: [
-      { qui: "Anthropic (Remote Control)", quoi: "Anthropic a lancé en 2026 une fonction qui permet de piloter depuis le téléphone une session Claude Code qui tourne sur l'ordinateur. Les fichiers restent sur l'ordinateur.", source: "code.claude.com" },
-      { qui: "Anne", quoi: "Anne fait déjà travailler plusieurs conversations Claude en parallèle sur ses projets, et utilise l'appli Claude sur son Samsung.", source: "Chez Anne" }
+      { qui: "Anthropic (Remote Control)", quoi: "Depuis 2026, une session Claude Code qui tourne sur l'ordinateur se pilote depuis le téléphone. Les fichiers restent sur l'ordinateur.", source: "code.claude.com" },
+      { qui: "Anne", quoi: "Anne fait travailler plusieurs conversations Claude en parallèle et suit depuis l'appli Claude sur son Samsung.", source: "Chez Anne" }
     ] },
-  { type: "astuces", titre: "Les astuces des pros", textes: [], astuces: [
-    "Dites clairement ce qui doit attendre votre accord : publier, envoyer, supprimer.",
-    "Demandez un résumé à la fin du travail.",
-    "Donnez une seule grosse tâche par conversation.",
-    "Branchez l'ordinateur portable sur secteur."
+  { type: "astuces", titre: "Astuces", textes: [], astuces: [
+    "Dites ce qui attend votre accord : publier, envoyer, supprimer.",
+    "Demandez un résumé à la fin.",
+    "Une grosse tâche par conversation.",
+    "Ordinateur portable sur secteur."
   ] },
-  { type: "limites", titre: "Ce qu'il faut savoir", textes: [
-    "Si l'ordinateur s'éteint ou perd internet, le travail s'arrête.",
-    "Claude peut rester bloqué en attendant votre réponse : jetez un œil au téléphone de temps en temps.",
-    "Certaines actions demandent toujours votre accord, même à distance."
+  { type: "limites", titre: "Limites", textes: [
+    "Ordinateur éteint ou sans internet : le travail s'arrête.",
+    "Claude attend vos réponses : regardez le téléphone de temps en temps.",
+    "Certaines actions demandent toujours votre accord."
   ] },
-  { type: "exercice", titre: "À vous de jouer", textes: ["Sur l'ordinateur, avant de partir."], phrase: "Pendant mon absence, fais [le travail]. Ne publie et n'envoie rien. Pose-moi tes questions, je répondrai depuis le téléphone, et fais-moi un résumé à la fin." }
+  { type: "exercice", titre: "À vous", textes: ["Sur l'ordinateur, avant de partir."], phrase: "Pendant mon absence, fais [le travail]. Ne publie et n'envoie rien. Pose-moi tes questions, je répondrai depuis le téléphone, et fais-moi un résumé à la fin." }
 ];
 
 window.COURS["verifier"] = [
-  { type: "marche", titre: "Comment ça marche", textes: [
-    "Une information circule, une offre semble trop belle, un mail paraît bizarre. Claude peut vous aider à savoir si c'est fiable.",
-    "Avec la recherche web, Claude cherche sur internet et donne les sources de ce qu'il dit. Vous pouvez cliquer pour vérifier vous-même.",
-    "Pour un mail ou un message suspect, il repère les signes d'arnaque : adresse d'envoi étrange, urgence, demande de mot de passe ou de paiement, fautes, lien qui ne mène pas au bon site.",
-    "Il distingue ce qui est sûr, ce qui est probable et ce qui est inconnu."
+  { type: "marche", titre: "Ce que ça fait", textes: [
+    "Claude dit si une information, une offre ou un mail est fiable.",
+    "Avec la recherche web, il cherche sur internet et donne ses sources, à ouvrir pour vérifier.",
+    "Signes d'arnaque qu'il repère : adresse d'envoi étrange, urgence, demande de mot de passe ou de paiement, fautes, lien vers un faux site.",
+    "Il distingue ce qui est sûr, probable ou inconnu."
   ] },
-  { type: "conversation", titre: "Un exemple pas à pas", textes: ["Anne reçoit un mail inquiétant."],
+  { type: "conversation", titre: "Exemple", textes: ["Un mail inquiétant."],
     echanges: [
       { qui: "vous", texte: "J'ai reçu ce mail qui dit que mon compte Instagram sera supprimé dans 24 heures si je ne clique pas sur le lien. C'est vrai ?" },
-      { qui: "claude", texte: "C'est très probablement une arnaque. Signes : l'urgence, l'adresse d'envoi qui n'est pas un domaine officiel de Meta, et un lien vers un site au nom étrange. Ne cliquez pas." },
+      { qui: "claude", texte: "Très probablement une arnaque : urgence, adresse d'envoi hors des domaines officiels de Meta, lien vers un site au nom étrange. Ne cliquez pas." },
       { qui: "vous", texte: "Comment vérifier pour être sûre ?" },
-      { qui: "claude", texte: "Ouvrez l'appli Instagram directement, sans passer par le mail. Dans les paramètres, Instagram montre les mails qu'il vous a vraiment envoyés récemment. Si ce mail n'y est pas, c'est faux." },
+      { qui: "claude", texte: "Ouvrez l'appli Instagram directement. Dans les paramètres, Instagram montre les mails qu'il vous a vraiment envoyés. Si celui-ci n'y est pas, il est faux." },
       { qui: "vous", texte: "Et cette info : un photographe dit qu'on n'a plus le droit de photographier dans la rue." },
-      { qui: "claude", texte: "J'ai cherché : je ne trouve aucune loi récente de ce type. Voici les sources. Ce qui existe, c'est le droit à l'image pour la diffusion, pas l'interdiction de photographier." }
+      { qui: "claude", texte: "Aucune loi récente de ce type trouvée. Sources ci-dessous. Ce qui existe : le droit à l'image pour la diffusion, pas une interdiction de photographier." }
     ] },
-  { type: "etapes", titre: "Comment faire", textes: ["À faire avant de cliquer, payer ou partager."],
+  { type: "etapes", titre: "Comment faire", textes: ["Avant de cliquer, payer ou partager."],
     etapes: [
-      { titre: "Ne pas cliquer", texte: "Ne cliquez sur aucun lien et ne répondez pas avant de vérifier." },
-      { titre: "Montrer le message à Claude", texte: "Faites une capture d'écran ou copiez le texte, avec l'adresse de l'expéditeur." },
+      { titre: "Ne pas cliquer", texte: "Aucun lien, aucune réponse avant vérification." },
+      { titre: "Montrer le message", texte: "Capture d'écran ou texte copié, avec l'adresse de l'expéditeur." },
       { titre: "Demander l'avis", texte: "« Est-ce fiable ? Quels sont les signes ? »" },
-      { titre: "Demander les sources", texte: "Pour une information, demandez « cherche sur internet et donne tes sources »." },
-      { titre: "Vérifier vous-même", texte: "Ouvrez une ou deux sources pour voir si elles disent bien ça." },
-      { titre: "Agir", texte: "Supprimez, signalez, ou passez par le site officiel." }
+      { titre: "Demander les sources", texte: "« Cherche sur internet et donne tes sources. »" },
+      { titre: "Vérifier vous-même", texte: "Ouvrez une ou deux sources." },
+      { titre: "Agir", texte: "Supprimer, signaler, ou passer par le site officiel." }
     ] },
-  { type: "reels", titre: "Ils l'ont fait", textes: ["Une fonction officielle de Claude."],
+  { type: "reels", titre: "Ils l'ont fait", textes: [],
     exemples: [
-      { qui: "Anthropic (recherche web)", quoi: "Depuis 2025, Claude peut chercher sur internet et cite directement ses sources, pour qu'on puisse vérifier les informations soi-même. La fonction est disponible dans tous les forfaits.", source: "anthropic.com" }
+      { qui: "Anthropic (recherche web)", quoi: "Depuis 2025, Claude cherche sur internet et cite ses sources. Disponible dans tous les forfaits.", source: "anthropic.com" }
     ] },
-  { type: "astuces", titre: "Les astuces des pros", textes: [], astuces: [
+  { type: "astuces", titre: "Astuces", textes: [], astuces: [
     "Demandez « quel est ton degré de certitude ? ».",
-    "Préférez les sources officielles : sites en .gouv.fr, organismes, journaux reconnus.",
-    "Pour une offre, demandez de chercher le nom de l'entreprise avec le mot « arnaque ».",
-    "Ne donnez jamais vos mots de passe ou codes, même si un message le demande."
+    "Préférez les sources officielles : .gouv.fr, organismes, journaux reconnus.",
+    "Pour une offre, faites chercher le nom de l'entreprise avec le mot « arnaque ».",
+    "Ne donnez jamais mots de passe ni codes, même sur demande d'un message."
   ] },
-  { type: "limites", titre: "Ce qu'il faut savoir", textes: [
-    "Claude peut se tromper ou mal résumer une source. Ouvrez les liens importants.",
-    "Une arnaque très bien faite peut lui échapper. Dans le doute, passez toujours par le site ou l'appli officielle.",
-    "Pour une information très récente, il peut ne rien trouver encore."
+  { type: "limites", titre: "Limites", textes: [
+    "Claude peut mal résumer une source. Ouvrez les liens importants.",
+    "Une arnaque bien faite peut lui échapper. Dans le doute, passez par le site ou l'appli officielle.",
+    "Information très récente : il peut ne rien trouver."
   ] },
-  { type: "exercice", titre: "À vous de jouer", textes: ["Prenez le dernier mail ou message un peu étrange que vous avez reçu."], phrase: "Voici un message que j'ai reçu. Est-ce fiable ? Liste les signes d'arnaque éventuels et dis-moi comment vérifier." }
+  { type: "exercice", titre: "À vous", textes: ["Le dernier message un peu étrange reçu."], phrase: "Voici un message que j'ai reçu. Est-ce fiable ? Liste les signes d'arnaque éventuels et dis-moi comment vérifier." }
 ];

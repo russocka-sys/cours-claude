@@ -82,7 +82,8 @@ function decouvrir(){
 // Chapitres d'un cours : introduction + chapitres ecrits (cours1..4.js), sinon la fiche
 function chapitres(t){
   var intro = { type:'intro', titre:'Le principe', textes:[t.accroche, t.pros] };
-  var c = (window.COURS && window.COURS[t.id]) || [
+  if (window.COURS && window.COURS[t.id]) return window.COURS[t.id];
+  var c = [
     { type:'reels', titre:'Des exemples', textes:[], exemples:t.exemples.map(function(e){ return { qui:e.titre, quoi:e.texte }; }) },
     { type:'etapes', titre:'Comment faire', textes:[], etapes:t.etapes.map(function(e,i){ return { titre:'Étape '+(i+1), texte:e }; }) },
     { type:'exercice', titre:'À vous de jouer', textes:[t.pourVous] }

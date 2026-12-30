@@ -1,4 +1,4 @@
-// Mon Claude : accueil. Aucune donnee personnelle dans ce fichier (il est en ligne) ; elles restent dans l'appareil.
+// Mon Claude : accueil. Fichier en ligne. Les conversations ajoutees a distance sont dans ajouts.js.
 (function(){
 var $ = function(i){ return document.getElementById(i); };
 var D = window.DONNEES || { projets:[], conv:[] };
@@ -6,7 +6,7 @@ var N = window.Natif || null;
 var CLE = 'monclaude';
 var S = JSON.parse(localStorage.getItem(CLE) || 'null') || { projets:[], conv:[] };
 D.projets.forEach(function(p){ if (!S.projets.some(function(x){ return x.id===p.id; })) S.projets.push(p); });
-D.conv.forEach(function(c){ if (!S.conv.some(function(x){ return x.url===c.url; })) S.conv.push(c); });
+D.conv.concat(window.AJOUTS || []).forEach(function(c){ if (!S.conv.some(function(x){ return x.url===c.url; })) S.conv.push(c); });
 function sauver(){ localStorage.setItem(CLE, JSON.stringify(S)); }
 sauver();
 if (N && /9466/.test(N.modele())) document.body.classList.add('leger');

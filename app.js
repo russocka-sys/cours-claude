@@ -1,9 +1,9 @@
 (function(){
-var T = window.THEMES, ecran = document.getElementById('ecran');
+var T = window.THEMES, AP = window.APPAREILS || [], TOUS = T.concat(AP), ecran = document.getElementById('ecran');
 var etat = JSON.parse(localStorage.getItem('coursclaude') || '{"choix":{}}');
 var onglet = 'decouvrir', ouvert = null, detail = false;
 function sauver(){ localStorage.setItem('coursclaude', JSON.stringify(etat)); compter(); }
-function compter(){ var n = T.filter(function(t){return etat.choix[t.id]==='oui';}).length; document.getElementById('nb').textContent = n || ''; }
+function compter(){ var n = TOUS.filter(function(t){return etat.choix[t.id]==='oui';}).length; document.getElementById('nb').textContent = n || ''; }
 function esc(s){ return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];}); }
 function clair(c){ return c + '22'; }
 
@@ -39,13 +39,13 @@ function dessin(nom, c){
 
 var chap = 0;
 function gras(s){ return esc(s).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>'); }
-function theme(id){ return T.filter(function(x){ return x.id===id; })[0]; }
+function theme(id){ return TOUS.filter(function(x){ return x.id===id; })[0]; }
 etat.page = etat.page || {}; etat.fini = etat.fini || {};
 
 function afficher(){
   document.querySelectorAll('#menu button').forEach(function(b){ b.classList.toggle('actif', b.dataset.onglet===onglet); });
   ecran.scrollTop = 0;
-  if (onglet==='decouvrir') decouvrir(); else if (ouvert) cours(ouvert); else mesCours();
+  if (ouvert) cours(ouvert); else if (onglet==='decouvrir') decouvrir(); else if (NOMS[onglet]) appareil(onglet); else mesCours();
 }
 
 function blocsDetail(t){
@@ -91,7 +91,7 @@ function chapitres(t){
   return [intro].concat(c);
 }
 
-var ICONE = { conversation:'bulle', etapes:'outils', reels:'etoiles', astuces:'idee', limites:'balance', exercice:'cible' };
+var ICONE = { pont:'liens', conversation:'bulle', etapes:'outils', reels:'etoiles', astuces:'idee', limites:'balance', exercice:'cible' };
 
 function rendreChapitre(t, c){
   var h = '';
@@ -102,15 +102,46 @@ function rendreChapitre(t, c){
   if (c.echanges) h += '<div class="tel"><div class="tel-haut">Claude</div>' + c.echanges.map(function(e){ return '<div class="msg '+(e.qui==='vous'?'vous':'claude')+'">'+gras(e.texte)+'</div>'; }).join('') + '</div>';
   if (c.etapes) h += '<ol class="frise">' + c.etapes.map(function(e){ return '<li><b>'+esc(e.titre)+'</b><span>'+gras(e.texte)+'</span></li>'; }).join('') + '</ol>';
   if (c.exemples) h += c.exemples.map(function(e){ return '<div class="reel"><div class="pastille" style="background:'+t.couleur+'">'+esc((e.qui||'?').charAt(0))+'</div><div><b>'+esc(e.qui)+'</b><p>'+gras(e.quoi)+'</p>'+(e.source?'<small>Source : '+esc(e.source)+'</small>':'')+'</div></div>'; }).join('');
+  if (c.chaine) h += '<div class="chaine">' + c.chaine.map(function(e){ return '<div class="maillon"><div class="objet">'+objet(e[0],t.couleur)+'</div><div><b>'+esc(e[0])+'</b><p>'+gras(e[1])+'</p></div></div>'; }).join('') + '</div>';
   if (c.astuces) h += '<ul class="astuces">' + c.astuces.map(function(a){ return '<li>'+gras(a)+'</li>'; }).join('') + '</ul>';
+  if (c.voir && c.voir.length) h += '<div class="voir"><div class="surtitre">Cours liés</div>' + c.voir.map(function(id){ var v = theme(id); return v ? '<button class="versvoir" data-id="'+id+'"><span class="mini" style="background:'+clair(v.couleur)+'">'+dessin(v.illu,v.couleur)+'</span><span>'+esc(v.titre)+'</span></button>' : ''; }).join('') + '</div>';
   if (c.phrase) h += '<div class="adire"><div class="surtitre">À dire à Claude</div><p>« '+esc(c.phrase)+' »</p><button class="lien" id="copier">Copier la phrase</button></div>';
   return h + '</div>';
+}
+
+// Onglets des appareils
+var NOMS = { s25:['Galaxy S25 Ultra','Votre téléphone'], tcl:['TCL NXTPAPER 11 Plus','Votre tablette'] };
+function objet(nom, c){
+  var e='#2B211C', f='#FFFDF9';
+  if (nom==='Claude') return '<svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="20" fill="'+c+'"/><path d="M24 11l3.4 9.600 9.600 3.400-9.600 3.400L24 37l-3.400-9.600L11 24l9.600-3.400z" fill="'+f+'"/></svg>';
+  if (nom==='Tablette TCL') return '<svg viewBox="0 0 48 48"><rect x="4" y="9" width="40" height="30" rx="4" fill="'+e+'"/><rect x="7" y="12" width="34" height="24" rx="2" fill="'+f+'"/><path d="M12 19h16M12 24h20M12 29h12" stroke="'+c+'" stroke-width="2.500" stroke-linecap="round"/></svg>';
+  if (nom==='Ordinateur') return '<svg viewBox="0 0 48 48"><rect x="8" y="9" width="32" height="22" rx="3" fill="'+e+'"/><rect x="11" y="12" width="26" height="16" rx="1" fill="'+c+'"/><path d="M4 34h40l-3 5H7z" fill="'+e+'"/></svg>';
+  return '<svg viewBox="0 0 48 48"><rect x="12" y="4" width="22" height="40" rx="4" fill="'+e+'"/><rect x="14.500" y="8" width="17" height="32" rx="1.500" fill="'+f+'"/><circle cx="19" cy="14" r="2.500" fill="'+c+'"/><circle cx="19" cy="21" r="2.500" fill="'+c+'"/><path d="M39 12v24l-1.500 5-1.500-5V12z" fill="'+c+'"/></svg>';
+}
+function vignettes(l){
+  return '<div class="grille">' + l.map(function(t){
+    var n = chapitres(t).length, p = etat.fini[t.id] ? n : (etat.page[t.id]||0);
+    var txt = etat.fini[t.id] ? 'Terminé ✓' : (etat.choix[t.id]==='oui' ? 'Chapitre '+(p+1)+' sur '+n : n+' chapitres');
+    return '<button class="vignette'+(etat.choix[t.id]==='non'?' ecartee':'')+'" data-id="'+t.id+'"><div class="vimg" style="background:'+clair(t.couleur)+'">'+dessin(t.illu,t.couleur)+'</div><div class="vtxt"><h3>'+esc(t.titre)+'</h3><p>'+txt+'</p></div></button>'; }).join('') + '</div>';
+}
+function appareil(a){
+  var h = '<div class="entete"><div class="surtitre">'+NOMS[a][1]+'</div><h1>'+NOMS[a][0]+'</h1></div>';
+  h += vignettes(AP.filter(function(t){ return t.app===a; }));
+  h += '<h2 class="section">Les deux appareils avec Claude</h2>' + vignettes(AP.filter(function(t){ return t.app==='pont'; }));
+  h += '<p class="note">Les noms des menus peuvent changer un peu selon la mise à jour de l’appareil.</p>';
+  ecran.innerHTML = h;
+  ecran.querySelectorAll('.vignette').forEach(function(b){ b.onclick = function(){ ouvrir(b.dataset.id); }; });
+}
+function ouvrir(id){
+  etat.choix[id]='oui';
+  if (etat.fini[id]) { etat.page[id]=0; delete etat.fini[id]; }
+  sauver(); ouvert = id; afficher();
 }
 
 function cours(id){
   var t = theme(id), ch = chapitres(t), n = ch.length;
   var i = Math.min(etat.page[id]||0, n-1);
-  var h = '<button class="retour" id="ret">← Mes cours</button>';
+  var h = '<button class="retour" id="ret">← '+(NOMS[onglet] ? NOMS[onglet][0] : 'Mes cours')+'</button>';
   h += '<div class="progres"><i style="width:'+((i+1)/n*100)+'%;background:'+t.couleur+'"></i></div><div class="surtitre" style="margin:-12px 0 14px">Chapitre '+(i+1)+' sur '+n+'</div>';
   h += '<div class="carte">' + rendreChapitre(t, ch[i]) + '</div>';
   h += '<div class="pied">';
@@ -120,18 +151,20 @@ function cours(id){
   ecran.innerHTML = h;
   var cp = document.getElementById('copier');
   if (cp) cp.onclick = function(){ try { navigator.clipboard.writeText(ch[i].phrase); cp.textContent='Copiée ✓'; } catch(e){} };
+  ecran.querySelectorAll('.versvoir').forEach(function(b){ b.onclick = function(){ ouvrir(b.dataset.id); }; });
   document.getElementById('ret').onclick = function(){ ouvert = null; afficher(); };
+  var apres = NOMS[onglet] ? onglet : 'decouvrir';
   var pr = document.getElementById('prec'); if (pr) pr.onclick = function(){ etat.page[id]=i-1; sauver(); afficher(); };
   document.getElementById('suite').onclick = function(){
     if (i<n-1){ etat.page[id]=i+1; sauver(); afficher(); }
-    else { etat.fini[id]=true; sauver(); ouvert=null; onglet='decouvrir'; afficher(); }
+    else { etat.fini[id]=true; sauver(); ouvert=null; onglet=apres; afficher(); }
   };
-  document.getElementById('tard').onclick = function(){ ouvert=null; onglet='decouvrir'; afficher(); };
-  document.getElementById('nonfin').onclick = function(){ etat.choix[id]='non'; delete etat.page[id]; delete etat.fini[id]; sauver(); ouvert=null; onglet='decouvrir'; afficher(); };
+  document.getElementById('tard').onclick = function(){ ouvert=null; onglet=apres; afficher(); };
+  document.getElementById('nonfin').onclick = function(){ etat.choix[id]='non'; delete etat.page[id]; delete etat.fini[id]; sauver(); ouvert=null; onglet=apres; afficher(); };
 }
 
 function mesCours(){
-  var l = T.filter(function(t){ return etat.choix[t.id]==='oui'; });
+  var l = TOUS.filter(function(t){ return etat.choix[t.id]==='oui'; });
   var h = '<div class="entete"><div class="surtitre">Vos centres d’intérêt</div><h1>Mes cours</h1></div>';
   if (!l.length) h += '<div class="vide"><div class="serif">Rien pour l’instant.</div>Dites « Intéressée » sur un thème dans Découvrir : le cours commence aussitôt et se range ici.</div>';
   else h += '<div class="liste">' + l.map(function(t){
